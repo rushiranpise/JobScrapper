@@ -4,8 +4,110 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-04 22:30:19](#batch-2026-12-04-22-30-19)
 - [Batch at 2026-12-04 13:10:33](#batch-2026-12-04-13-10-33)
 - [Batch at 2026-12-04 02:26:34](#batch-2026-12-04-02-26-34)
+
+<h3 id='batch-2026-12-04-22-30-19'>🕐 Batch at 2026-12-04 22:30:19</h3>
+
+📊 **Total jobs in this batch: 10**
+
+**Per company:**
+- Anduril Industries: 2 jobs
+- Flexport: 1 job
+- Natera : 1 job
+- Pure storage: 1 job
+- Rescale : 1 job
+- Roblox: 1 job
+- Toast: 1 job
+- Virtu Financial: 1 job
+- Xometry: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Atlanta, Georgia, United States</td>
+      <td>Electrical Sustainment Engineer</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5317810007?gh_jid=5317810007'>Apply</a></td>
+      <td>Dec 04, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Costa Mesa, California, United States</td>
+      <td>Master Data, Production Analyst</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5317803007?gh_jid=5317803007'>Apply</a></td>
+      <td>Dec 04, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Flexport</b></td>
+      <td>Bellevue, Washington, United States</td>
+      <td>Software Engineer II, Warehouse Management Systems</td>
+      <td><a href='https://job-boards.greenhouse.io/flexport/jobs/8448613'>Apply</a></td>
+      <td>Dec 04, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Natera </b></td>
+      <td>US Remote</td>
+      <td>EHR Training and Enablement</td>
+      <td><a href='https://job-boards.greenhouse.io/natera/jobs/6266954004'>Apply</a></td>
+      <td>Dec 04, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Pure storage</b></td>
+      <td>Santa Clara, California</td>
+      <td>Firmware Engineer - Escalations and Sustaining</td>
+      <td><a href='https://job-boards.greenhouse.io/purestorage/jobs/8444147'>Apply</a></td>
+      <td>Dec 04, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Rescale </b></td>
+      <td>Remote (United States)</td>
+      <td>Intern - Software Engineer, AI</td>
+      <td><a href='https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912'>Apply</a></td>
+      <td>Dec 04, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Roblox</b></td>
+      <td>San Mateo, CA, United States</td>
+      <td>Executive Business Partner, Data, Science and Analytics</td>
+      <td><a href='https://careers.roblox.com/jobs/8447875?gh_jid=8447875'>Apply</a></td>
+      <td>Dec 04, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Toast</b></td>
+      <td>Remote, US</td>
+      <td>Software Engineer, Toast Delivery Services</td>
+      <td><a href='https://careers.toasttab.com/jobs?gh_jid=8167216'>Apply</a></td>
+      <td>Dec 04, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Virtu Financial</b></td>
+      <td>New York</td>
+      <td>Internship - Trading Operations Analyst</td>
+      <td><a href='https://job-boards.greenhouse.io/virtu/jobs/5827302002'>Apply</a></td>
+      <td>Jan 13, 2022</td>
+    </tr>
+    <tr>
+      <td><b>Xometry</b></td>
+      <td>North Bethesda, MD</td>
+      <td>Corporate Development Intern</td>
+      <td><a href='https://job-boards.greenhouse.io/xometry/jobs/5317293007'>Apply</a></td>
+      <td>Dec 04, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-04-13-10-33'>🕐 Batch at 2026-12-04 13:10:33</h3>
 
@@ -178,7 +280,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-04-02-26-34'>🕐 Batch at 2026-12-04 02:26:34</h3>
 
 📊 **Total jobs in this batch: 18**
