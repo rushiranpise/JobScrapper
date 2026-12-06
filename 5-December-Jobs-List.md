@@ -4,8 +4,39 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-05 22:08:11](#batch-2026-12-05-22-08-11)
 - [Batch at 2026-12-05 16:41:20](#batch-2026-12-05-16-41-20)
 - [Batch at 2026-12-05 07:59:54](#batch-2026-12-05-07-59-54)
+
+<h3 id='batch-2026-12-05-22-08-11'>🕐 Batch at 2026-12-05 22:08:11</h3>
+
+📊 **Total jobs in this batch: 1**
+
+**Per company:**
+- Verily: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Verily</b></td>
+      <td>Boston, Massachusetts</td>
+      <td>Software Engineer III, Pre Platform Agents</td>
+      <td><a href='https://verily.wd1.myworkdayjobs.com/en-US/Verily_Careers/job/Boston-Massachusetts/Software-Engineer-III--Pre-Platform-Agents_REQ-1046'>Apply</a></td>
+      <td>Posted 11 Days Ago</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-05-16-41-20'>🕐 Batch at 2026-12-05 16:41:20</h3>
 
@@ -204,7 +235,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-05-07-59-54'>🕐 Batch at 2026-12-05 07:59:54</h3>
 
 📊 **Total jobs in this batch: 10**
