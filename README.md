@@ -1,23 +1,30 @@
-# 📢 Job Listings for December 07, 2026
+# 📢 Job Listings for December 08, 2026
 
 > New software engineering jobs discovered hourly. Latest batches appear first.
 
 ## 📑 Batch Index
 
-- [Batch at 2026-12-07 11:02:19](#batch-2026-12-07-11-02-19)
+- [Batch at 2026-12-08 02:16:07](#batch-2026-12-08-02-16-07)
 
-<h3 id='batch-2026-12-07-11-02-19'>🕐 Batch at 2026-12-07 11:02:19</h3>
+<h3 id='batch-2026-12-08-02-16-07'>🕐 Batch at 2026-12-08 02:16:07</h3>
 
-📊 **Total jobs in this batch: 10**
+📊 **Total jobs in this batch: 19**
 
 **Per company:**
+- Anduril Industries: 2 jobs
 - Clear: 1 job
-- Elastic: 1 job
-- OpenAI: 1 job
-- Pinterest: 1 job
-- Snowflake: 2 jobs
-- spacex: 3 jobs
-- WEX: 1 job
+- Core Weave: 3 jobs
+- Duolingo: 2 jobs
+- One: 1 job
+- Pure storage: 1 job
+- Samsun Gresearchamericainternship: 1 job
+- Samsung semiconductor: 1 job
+- spacex: 2 jobs
+- Twilio: 1 job
+- Upstart: 1 job
+- Waymo: 1 job
+- Woven: 1 job
+- Zoox: 1 job
 
 <table>
   <thead>
@@ -31,74 +38,137 @@
   </thead>
   <tbody>
     <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Costa Mesa, California, United States</td>
+      <td>Quality Enterprise Systems Engineer, Global Quality Data</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5317622007?gh_jid=5317622007'>Apply</a></td>
+      <td>Dec 07, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Ashville, Ohio, United States</td>
+      <td>Technical Trainer, Manufacturing</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5313802007?gh_jid=5313802007'>Apply</a></td>
+      <td>Dec 07, 2026</td>
+    </tr>
+    <tr>
       <td><b>Clear</b></td>
-      <td>New York, NY, United States </td>
-      <td>Hardware Infrastructure Engineer III</td>
-      <td><a href='https://job-boards.greenhouse.io/clear/jobs/8337153'>Apply</a></td>
+      <td>New York, New York, United States</td>
+      <td>Software Development Engineer II, Infrastructure</td>
+      <td><a href='https://job-boards.greenhouse.io/clear/jobs/8381598'>Apply</a></td>
       <td>Dec 07, 2026</td>
     </tr>
     <tr>
-      <td><b>Elastic</b></td>
-      <td>Australia; India</td>
-      <td>Site Reliability Engineer, Platform Infrastructure</td>
-      <td><a href='https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046'>Apply</a></td>
+      <td><b>Core Weave</b></td>
+      <td>Hillsboro, OR</td>
+      <td>Data Center Technician - Hillsboro, OR</td>
+      <td><a href='https://coreweave.com/careers/job?4733904006&board=coreweave&gh_jid=4733904006'>Apply</a></td>
       <td>Dec 07, 2026</td>
     </tr>
     <tr>
-      <td><b>OpenAI</b></td>
-      <td>US - Remote</td>
-      <td>Geotechnical Engineer, Data Center Development</td>
-      <td><a href='https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9'>Apply</a></td>
+      <td><b>Core Weave</b></td>
+      <td>Marble, NC</td>
+      <td>Data Center Technician - Marble, NC</td>
+      <td><a href='https://coreweave.com/careers/job?4733888006&board=coreweave&gh_jid=4733888006'>Apply</a></td>
       <td>Dec 07, 2026</td>
     </tr>
     <tr>
-      <td><b>Pinterest</b></td>
-      <td>San Francisco, CA, US; Seattle, WA, US</td>
-      <td>Software Engineer Intern, AI Enablement (USA)</td>
-      <td><a href='https://www.pinterestcareers.com/jobs/?gh_jid=8443043'>Apply</a></td>
+      <td><b>Core Weave</b></td>
+      <td>Richmond, VA</td>
+      <td>Data Center Technician - Richmond, VA</td>
+      <td><a href='https://coreweave.com/careers/job?4734457006&board=coreweave&gh_jid=4734457006'>Apply</a></td>
       <td>Dec 07, 2026</td>
     </tr>
     <tr>
-      <td><b>Snowflake</b></td>
-      <td>US-CA-Menlo Park</td>
-      <td>Software Engineer - Cortex Tools</td>
-      <td><a href='https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83'>Apply</a></td>
+      <td><b>Duolingo</b></td>
+      <td>Pittsburgh, PA</td>
+      <td>Creative Technology, Thrive Intern</td>
+      <td><a href='https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002'>Apply</a></td>
       <td>Dec 07, 2026</td>
     </tr>
     <tr>
-      <td><b>Snowflake</b></td>
-      <td>US-USA-Remote</td>
-      <td>AI Incubation & Platform Specialist</td>
-      <td><a href='https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f'>Apply</a></td>
+      <td><b>Duolingo</b></td>
+      <td>Pittsburgh, PA</td>
+      <td>Technical Animator, Thrive Intern</td>
+      <td><a href='https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002'>Apply</a></td>
+      <td>Dec 07, 2026</td>
+    </tr>
+    <tr>
+      <td><b>One</b></td>
+      <td>United States (Remote)</td>
+      <td>Software Engineer, Servicing Engineering</td>
+      <td><a href='https://jobs.ashbyhq.com/oneapp/742e70aa-84ff-44e0-b1a2-54a1d8cc68fe'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Pure storage</b></td>
+      <td>Santa Clara, California</td>
+      <td>Software Engineer, Hyperscale CI and Testfleet Support</td>
+      <td><a href='https://job-boards.greenhouse.io/purestorage/jobs/8442717'>Apply</a></td>
+      <td>Dec 07, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Samsun Gresearchamericainternship</b></td>
+      <td>665 Clyde Avenue, Mountain View,  CA, USA</td>
+      <td>2027 Spring/Summer Intern, Memory and Personalization</td>
+      <td><a href='https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002'>Apply</a></td>
+      <td>Dec 07, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Samsung semiconductor</b></td>
+      <td>San Jose, California, United States</td>
+      <td>Intern, Generative AI Software Engineer</td>
+      <td><a href='https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Starbase, TX</td>
+      <td>Fiber Technician, Data Center</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8974885002?gh_jid=8974885002'>Apply</a></td>
       <td>Dec 07, 2026</td>
     </tr>
     <tr>
       <td><b>spacex</b></td>
-      <td>Cape Canaveral, FL</td>
-      <td>Data & Control Systems Technician (Starship Launch Hardware) </td>
-      <td><a href='https://boards.greenhouse.io/spacex/jobs/8944758002?gh_jid=8944758002'>Apply</a></td>
+      <td>Hawthorne, CA</td>
+      <td>Full Stack Software Engineer (Components - Software Tools)</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8974631002?gh_jid=8974631002'>Apply</a></td>
       <td>Dec 07, 2026</td>
     </tr>
     <tr>
-      <td><b>spacex</b></td>
-      <td>Bastrop, TX</td>
-      <td>New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)</td>
-      <td><a href='https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002'>Apply</a></td>
+      <td><b>Twilio</b></td>
+      <td>Remote - US</td>
+      <td>Architect, Software Engineering</td>
+      <td><a href='https://job-boards.greenhouse.io/twilio/jobs/8448058'>Apply</a></td>
       <td>Dec 07, 2026</td>
     </tr>
     <tr>
-      <td><b>spacex</b></td>
-      <td>Bastrop, TX</td>
-      <td>New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)</td>
-      <td><a href='https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002'>Apply</a></td>
+      <td><b>Upstart</b></td>
+      <td>United States | Remote</td>
+      <td>Associate, Regulatory Reporting & Data Specialist</td>
+      <td><a href='https://careers.upstart.com/jobs?gh_jid=8460862'>Apply</a></td>
       <td>Dec 07, 2026</td>
     </tr>
     <tr>
-      <td><b>WEX</b></td>
-      <td>US - Remote</td>
-      <td>Data Analyst, Product Analytics</td>
-      <td><a href='https://wexinc.wd5.myworkdayjobs.com/en-US/WEXInc/job/US---Remote/Data-Analyst--Product-Analytics_R23385'>Apply</a></td>
-      <td>Posted 6 Days Ago</td>
+      <td><b>Waymo</b></td>
+      <td>Mountain View, California</td>
+      <td>2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer</td>
+      <td><a href='https://careers.withwaymo.com/jobs?gh_jid=8458009'>Apply</a></td>
+      <td>Dec 07, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Woven</b></td>
+      <td>Palo Alto, CA</td>
+      <td>Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)</td>
+      <td><a href='https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd'>Apply</a></td>
+      <td>2026-12-08 00:07:08</td>
+    </tr>
+    <tr>
+      <td><b>Zoox</b></td>
+      <td>Foster City, CA</td>
+      <td>Software Engineer - Perception Metrics Platform</td>
+      <td><a href='https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452'>Apply</a></td>
+      <td>2026-12-07 20:39:48</td>
     </tr>
   </tbody>
 <table>
