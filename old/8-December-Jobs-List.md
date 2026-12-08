@@ -4,7 +4,199 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-08 15:54:18](#batch-2026-12-08-15-54-18)
 - [Batch at 2026-12-08 02:16:07](#batch-2026-12-08-02-16-07)
+
+<h3 id='batch-2026-12-08-15-54-18'>🕐 Batch at 2026-12-08 15:54:18</h3>
+
+📊 **Total jobs in this batch: 22**
+
+**Per company:**
+- ALTEN Technology USA: 1 job
+- Anduril Industries: 2 jobs
+- Motorola Solutions, Inc: 2 jobs
+- Coinbase: 2 jobs
+- Databricks: 1 job
+- Fivetran: 1 job
+- MongoDB: 2 jobs
+- OpenAI: 1 job
+- SharkNinja: 2 jobs
+- Skyryse: 1 job
+- spacex: 3 jobs
+- Stripe: 1 job
+- Salesforce: 1 job
+- Vast: 1 job
+- Waymo: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>ALTEN Technology USA</b></td>
+      <td>Mobile, Alabama, United States</td>
+      <td>Enterprise Architect (Infrastructure Cloud) </td>
+      <td><a href='https://job-boards.greenhouse.io/altentechnologyusa/jobs/5320918007'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Fort Collins, Colorado, United States</td>
+      <td>Production Software Engineer</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Atlanta, Georgia, United States</td>
+      <td>Trainer, Altius-600</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5315167007?gh_jid=5315167007'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Motorola Solutions, Inc</b></td>
+      <td>Waltham, MA</td>
+      <td>Applied ML Researcher - Computer Vision (Waltham, MA Hybrid)</td>
+      <td><a href='https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Waltham-MA/Applied-ML-Researcher--Waltham--MA-Hybrid-_R70986'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Motorola Solutions, Inc</b></td>
+      <td>Schaumburg, IL, More...</td>
+      <td>Entry level software engineer</td>
+      <td><a href='https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Coinbase</b></td>
+      <td>Remote - USA</td>
+      <td>Data Analytics Engineer</td>
+      <td><a href='https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Coinbase</b></td>
+      <td>Remote - USA</td>
+      <td>Software Engineer</td>
+      <td><a href='https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Databricks</b></td>
+      <td>Maryland; Virginia; Washington, D.C.</td>
+      <td>AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)</td>
+      <td><a href='https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Fivetran</b></td>
+      <td>Oakland, California, United States, AMER</td>
+      <td>AI Technical Engineer</td>
+      <td><a href='https://www.fivetran.com/careers/job?gh_jid=8225825003'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>MongoDB</b></td>
+      <td>New York City</td>
+      <td>2027 - AI and People Transformation Intern, NYC</td>
+      <td><a href='https://www.mongodb.com/careers/job/?gh_jid=8462940'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>MongoDB</b></td>
+      <td>New York City</td>
+      <td>2027 - Tax Intern, New York City</td>
+      <td><a href='https://www.mongodb.com/careers/job/?gh_jid=8462947'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>OpenAI</b></td>
+      <td>US - Remote</td>
+      <td>2026 Data Center OpenHouse, Eastland, Texas</td>
+      <td><a href='https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>SharkNinja</b></td>
+      <td>Needham, MA, United States</td>
+      <td>Spring 2027: Product Development Co-op, Ninja (January to June)</td>
+      <td><a href='https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>SharkNinja</b></td>
+      <td>Needham, MA, United States</td>
+      <td>Spring 2027: Product Development Co-op, Shark (January to June)</td>
+      <td><a href='https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Skyryse</b></td>
+      <td>El Segundo, CA</td>
+      <td>App Developer</td>
+      <td><a href='https://job-boards.greenhouse.io/skyryse/jobs/8464553'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>San Francisco, CA</td>
+      <td>Developer Experience Engineer</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8969402002?gh_jid=8969402002'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Bastrop, TX</td>
+      <td>Environmental Health & Safety Specialist, Technical Training </td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8971898002?gh_jid=8971898002'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Starbase, TX</td>
+      <td>Supervisor, IT Data Center (3rd Shift)</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8977110002?gh_jid=8977110002'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Stripe</b></td>
+      <td>US - San Francisco, Seattle, New York City</td>
+      <td>Software Engineer, Terminal Developer Productivity</td>
+      <td><a href='https://stripe.com/jobs/search?gh_jid=8318506'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Salesforce</b></td>
+      <td>California - San Francisco</td>
+      <td>Software Engineering PMTS</td>
+      <td><a href='https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR371284'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Vast</b></td>
+      <td>Hawthorne, California, United States</td>
+      <td>CNC Programmer</td>
+      <td><a href='https://boards.greenhouse.io/vast/jobs/4734710006?gh_jid=4734710006'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Waymo</b></td>
+      <td>Mountain View, California</td>
+      <td>2027 Summer Intern, BS/MS, Machine Learning Engineer</td>
+      <td><a href='https://careers.withwaymo.com/jobs?gh_jid=8464008'>Apply</a></td>
+      <td>Dec 08, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-08-02-16-07'>🕐 Batch at 2026-12-08 02:16:07</h3>
 
@@ -174,4 +366,3 @@
 <table>
 
 ---
-
