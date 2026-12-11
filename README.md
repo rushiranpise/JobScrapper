@@ -1,24 +1,27 @@
-# 📢 Job Listings for December 10, 2026
+# 📢 Job Listings for December 11, 2026
 
 > New software engineering jobs discovered hourly. Latest batches appear first.
 
 ## 📑 Batch Index
 
-- [Batch at 2026-12-10 14:44:35](#batch-2026-12-10-14-44-35)
+- [Batch at 2026-12-11 06:02:59](#batch-2026-12-11-06-02-59)
 
-<h3 id='batch-2026-12-10-14-44-35'>🕐 Batch at 2026-12-10 14:44:35</h3>
+<h3 id='batch-2026-12-11-06-02-59'>🕐 Batch at 2026-12-11 06:02:59</h3>
 
-📊 **Total jobs in this batch: 17**
+📊 **Total jobs in this batch: 15**
 
 **Per company:**
-- ALTEN Technology USA: 1 job
-- Anduril Industries: 6 jobs
+- BAH: 5 jobs
 - Core Weave: 1 job
-- Flexport: 1 job
-- Pure storage: 1 job
-- Salesforce: 2 jobs
-- spacex: 4 jobs
-- Zoox: 1 job
+- nVent: 1 job
+- PlayStation Global: 1 job
+- Pluralsight: 1 job
+- Roblox: 1 job
+- Roku: 1 job
+- Snaplogic: 1 job
+- Twilio: 1 job
+- Versana: 1 job
+- Waymo: 1 job
 
 <table>
   <thead>
@@ -32,123 +35,109 @@
   </thead>
   <tbody>
     <tr>
-      <td><b>ALTEN Technology USA</b></td>
-      <td>Chelsea, Michigan, United States</td>
-      <td>Vehicle Dynamics Engineer - Chassis, Ride & Handling</td>
-      <td><a href='https://job-boards.greenhouse.io/altentechnologyusa/jobs/5291407007'>Apply</a></td>
-      <td>Nov 10, 2026</td>
+      <td><b>BAH</b></td>
+      <td>Washington, DC</td>
+      <td>University - Summer 2027 Quantum Computing Research Intern</td>
+      <td><a href='https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254831'>Apply</a></td>
+      <td>Posted Yesterday</td>
     </tr>
     <tr>
-      <td><b>Anduril Industries</b></td>
-      <td>Costa Mesa, California, United States</td>
-      <td>AI Engineer</td>
-      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007'>Apply</a></td>
-      <td>Dec 10, 2026</td>
+      <td><b>BAH</b></td>
+      <td>Fort Walton Beach, FL</td>
+      <td>University - 2027 Summer Games Systems Engineer Intern - Ft. Walton Beach, FL</td>
+      <td><a href='https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053'>Apply</a></td>
+      <td>Posted Yesterday</td>
     </tr>
     <tr>
-      <td><b>Anduril Industries</b></td>
-      <td>Waltham, Massachusetts, United States</td>
-      <td>Robotics Software Engineer</td>
-      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5323745007?gh_jid=5323745007'>Apply</a></td>
-      <td>Dec 10, 2026</td>
+      <td><b>BAH</b></td>
+      <td>Killeen, TX</td>
+      <td>Collective Training Exercise Planner</td>
+      <td><a href='https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Killeen-TX/Collective-Training-Exercise-Planner_R0255220'>Apply</a></td>
+      <td>Posted Yesterday</td>
     </tr>
     <tr>
-      <td><b>Anduril Industries</b></td>
-      <td>Waltham, Massachusetts, United States</td>
-      <td>Software Engineer, GNC</td>
-      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5208801007?gh_jid=5208801007'>Apply</a></td>
-      <td>Dec 10, 2026</td>
+      <td><b>BAH</b></td>
+      <td>Lexington Park, MD</td>
+      <td>Software Engineer, Mid</td>
+      <td><a href='https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-Park-MD/Software-Engineer--Mid_R0255127-1'>Apply</a></td>
+      <td>Posted Yesterday</td>
     </tr>
     <tr>
-      <td><b>Anduril Industries</b></td>
-      <td>Waltham, Massachusetts, United States</td>
-      <td>Software Engineer, GNC Modeling</td>
-      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5323741007?gh_jid=5323741007'>Apply</a></td>
-      <td>Dec 10, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Anduril Industries</b></td>
-      <td>Washington, District of Columbia, United States</td>
-      <td>Software Engineer, Robotics Tracking and Fusion</td>
-      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007'>Apply</a></td>
-      <td>Dec 10, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Anduril Industries</b></td>
-      <td>Waltham, Massachusetts, United States</td>
-      <td>Software Engineer, Robotics Tracking and Fusion</td>
-      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007'>Apply</a></td>
-      <td>Dec 10, 2026</td>
+      <td><b>BAH</b></td>
+      <td>Camp Lejeune, NC</td>
+      <td>Data Engineer</td>
+      <td><a href='https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Camp-Lejeune-NC/Data-Engineer_R0255097'>Apply</a></td>
+      <td>Posted Yesterday</td>
     </tr>
     <tr>
       <td><b>Core Weave</b></td>
-      <td>Ellendale, ND</td>
-      <td>Data Center Technician - Ellendale, ND</td>
-      <td><a href='https://coreweave.com/careers/job?4735072006&board=coreweave&gh_jid=4735072006'>Apply</a></td>
-      <td>Dec 10, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Flexport</b></td>
-      <td>Dallas, Texas, United States</td>
-      <td>Capital Solutions Analyst</td>
-      <td><a href='https://job-boards.greenhouse.io/flexport/jobs/8435053'>Apply</a></td>
-      <td>Dec 10, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Pure storage</b></td>
-      <td>Melbourne, Australia; Sydney, Australia</td>
-      <td>Cloud Native Architect, ANZ</td>
-      <td><a href='https://job-boards.greenhouse.io/purestorage/jobs/8439987'>Apply</a></td>
-      <td>Dec 10, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Salesforce</b></td>
-      <td>Indiana - Indianapolis</td>
-      <td>Summer 2027 Intern - Demand & Delivery</td>
-      <td><a href='https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1'>Apply</a></td>
-      <td>Posted Today</td>
-    </tr>
-    <tr>
-      <td><b>Salesforce</b></td>
-      <td>Indiana - Indianapolis</td>
-      <td>Summer 2027 Intern - Q2C Innovation</td>
-      <td><a href='https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377-1'>Apply</a></td>
-      <td>Posted Today</td>
-    </tr>
-    <tr>
-      <td><b>spacex</b></td>
-      <td>Memphis, TN</td>
-      <td>Automation & Controls Specialist, Data Center Facilities</td>
-      <td><a href='https://boards.greenhouse.io/spacex/jobs/8981335002?gh_jid=8981335002'>Apply</a></td>
-      <td>Dec 10, 2026</td>
-    </tr>
-    <tr>
-      <td><b>spacex</b></td>
-      <td>Starbase, TX</td>
-      <td>Material Handler, Heatshield (Starship)</td>
-      <td><a href='https://boards.greenhouse.io/spacex/jobs/8980217002?gh_jid=8980217002'>Apply</a></td>
+      <td>Dallas, TX / Bellevue, WA / Sunnyvale, CA</td>
+      <td>Cloud Infrastructure Engineer</td>
+      <td><a href='https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006'>Apply</a></td>
       <td>Dec 09, 2026</td>
     </tr>
     <tr>
-      <td><b>spacex</b></td>
-      <td>Bastrop, TX</td>
-      <td>Operations Engineer II, Applied AI (Starlink Regulatory) </td>
-      <td><a href='https://boards.greenhouse.io/spacex/jobs/8981935002?gh_jid=8981935002'>Apply</a></td>
+      <td><b>nVent</b></td>
+      <td>Solon, OH, US</td>
+      <td>Data Analyst</td>
+      <td><a href='https://nvent.wd5.myworkdayjobs.com/en-US/nVent/job/Solon-OH-US/Data-Analyst_R24656'>Apply</a></td>
+      <td>Posted 2 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>PlayStation Global</b></td>
+      <td>United States, San Mateo, CA</td>
+      <td>Developer Support Engineer </td>
+      <td><a href='https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6260722004'>Apply</a></td>
+      <td>Dec 11, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Pluralsight</b></td>
+      <td>Remote - USA</td>
+      <td>Data Scientist</td>
+      <td><a href='https://pluralsight.wd1.myworkdayjobs.com/en-US/Careers/job/Remote---USA/Data-Scientist_R0014502-1'>Apply</a></td>
+      <td>Posted 2 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>Roblox</b></td>
+      <td>San Mateo, CA, United States</td>
+      <td>[2027] Data Scientist - PhD Early Career - Economy</td>
+      <td><a href='https://careers.roblox.com/jobs/8379556?gh_jid=8379556'>Apply</a></td>
       <td>Dec 10, 2026</td>
     </tr>
     <tr>
-      <td><b>spacex</b></td>
-      <td>Washington, DC</td>
-      <td>Operations Engineer II, Applied AI (Starlink Regulatory) </td>
-      <td><a href='https://boards.greenhouse.io/spacex/jobs/8981923002?gh_jid=8981923002'>Apply</a></td>
+      <td><b>Roku</b></td>
+      <td>San Jose, California</td>
+      <td>AI Software Engineer, Early Careers</td>
+      <td><a href='https://www.weareroku.com/jobs/8475677?gh_jid=8475677'>Apply</a></td>
       <td>Dec 10, 2026</td>
     </tr>
     <tr>
-      <td><b>Zoox</b></td>
-      <td>Foster City, CA</td>
-      <td>Software Systems Engineer - Software Health and Complexity</td>
-      <td><a href='https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3'>Apply</a></td>
-      <td>2026-12-10 20:16:25</td>
+      <td><b>Snaplogic</b></td>
+      <td>United States</td>
+      <td>Cloud Platform Architect</td>
+      <td><a href='https://jobs.lever.co/snaplogic/7e16d3cb-a3a2-46e5-9e88-4d92a1c8f11b'>Apply</a></td>
+      <td>2026-12-11 00:08:57</td>
+    </tr>
+    <tr>
+      <td><b>Twilio</b></td>
+      <td>Remote - US</td>
+      <td>Software Engineer (L3)</td>
+      <td><a href='https://job-boards.greenhouse.io/twilio/jobs/8470849'>Apply</a></td>
+      <td>Dec 10, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Versana</b></td>
+      <td>Raleigh, NC</td>
+      <td>Full Stack Software Engineer</td>
+      <td><a href='https://jobs.lever.co/Versana/9b7c28d4-fcb8-4399-8a88-8f52399abfcb'>Apply</a></td>
+      <td>2026-12-10 22:26:07</td>
+    </tr>
+    <tr>
+      <td><b>Waymo</b></td>
+      <td>Mountain View, CA, USA </td>
+      <td>2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation</td>
+      <td><a href='https://careers.withwaymo.com/jobs?gh_jid=8471060'>Apply</a></td>
+      <td>Dec 10, 2026</td>
     </tr>
   </tbody>
 <table>
