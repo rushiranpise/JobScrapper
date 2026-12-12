@@ -1,174 +1,174 @@
 
-✅ Scraped 15 new jobs. Output saved to 'output.csv'.
-📦 Appended 15 jobs to 'output_old.csv'
+✅ Scraped 14 new jobs. Output saved to 'output.csv'.
+📦 Appended 14 jobs to 'output_old.csv'
 NEW_JOBS_START
-[{"company":"BAH","title":"University - Summer 2027 Quantum Computing Research Intern","location":"Washington, DC","link":"https:\/\/bah.wd1.myworkdayjobs.com\/en-US\/BAH_Jobs\/job\/Washington-DC\/University---Summer-2027-Quantum-Computing-Research-Intern_R0254831","postedOn":"Posted Yesterday","updatedOn":null},{"company":"BAH","title":"University - 2027 Summer Games Systems Engineer Intern - Ft. Walton Beach, FL","location":"Fort Walton Beach, FL","link":"https:\/\/bah.wd1.myworkdayjobs.com\/en-US\/BAH_Jobs\/job\/Fort-Walton-Beach-FL\/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053","postedOn":"Posted Yesterday","updatedOn":null},{"company":"BAH","title":"Collective Training Exercise Planner","location":"Killeen, TX","link":"https:\/\/bah.wd1.myworkdayjobs.com\/en-US\/BAH_Jobs\/job\/Killeen-TX\/Collective-Training-Exercise-Planner_R0255220","postedOn":"Posted Yesterday","updatedOn":null},{"company":"BAH","title":"Software Engineer, Mid","location":"Lexington Park, MD","link":"https:\/\/bah.wd1.myworkdayjobs.com\/en-US\/BAH_Jobs\/job\/Lexington-Park-MD\/Software-Engineer--Mid_R0255127-1","postedOn":"Posted Yesterday","updatedOn":null},{"company":"BAH","title":"Data Engineer","location":"Camp Lejeune, NC","link":"https:\/\/bah.wd1.myworkdayjobs.com\/en-US\/BAH_Jobs\/job\/Camp-Lejeune-NC\/Data-Engineer_R0255097","postedOn":"Posted Yesterday","updatedOn":null},{"company":"Core Weave","title":"Cloud Infrastructure Engineer","location":"Dallas, TX \/ Bellevue, WA \/ Sunnyvale, CA","link":"https:\/\/coreweave.com\/careers\/job?4734795006&board=coreweave&gh_jid=4734795006","postedOn":"2026-12-09T16:06:15-05:00","updatedOn":"2026-12-10T18:06:10-05:00"},{"company":"nVent","title":"Data Analyst","location":"Solon, OH, US","link":"https:\/\/nvent.wd5.myworkdayjobs.com\/en-US\/nVent\/job\/Solon-OH-US\/Data-Analyst_R24656","postedOn":"Posted 2 Days Ago","updatedOn":null},{"company":"PlayStation Global","title":"Developer Support Engineer ","location":"United States, San Mateo, CA","link":"https:\/\/job-boards.greenhouse.io\/sonyinteractiveentertainmentglobal\/jobs\/6260722004","postedOn":"2026-12-11T01:54:28-05:00","updatedOn":"2026-12-11T02:00:53-05:00"},{"company":"Pluralsight","title":"Data Scientist","location":"Remote - USA","link":"https:\/\/pluralsight.wd1.myworkdayjobs.com\/en-US\/Careers\/job\/Remote---USA\/Data-Scientist_R0014502-1","postedOn":"Posted 2 Days Ago","updatedOn":null},{"company":"Roblox","title":"[2027] Data Scientist - PhD Early Career - Economy","location":"San Mateo, CA, United States","link":"https:\/\/careers.roblox.com\/jobs\/8379556?gh_jid=8379556","postedOn":"2026-12-10T19:58:22-05:00","updatedOn":"2026-12-10T19:58:22-05:00"},{"company":"Roku","title":"AI Software Engineer, Early Careers","location":"San Jose, California","link":"https:\/\/www.weareroku.com\/jobs\/8475677?gh_jid=8475677","postedOn":"2026-12-10T20:42:40-05:00","updatedOn":"2026-12-10T20:42:40-05:00"},{"company":"Snaplogic","title":"Cloud Platform Architect","location":"United States","link":"https:\/\/jobs.lever.co\/snaplogic\/7e16d3cb-a3a2-46e5-9e88-4d92a1c8f11b","postedOn":"2026-12-11 00:08:57","updatedOn":"N\/A"},{"company":"Twilio","title":"Software Engineer (L3)","location":"Remote - US","link":"https:\/\/job-boards.greenhouse.io\/twilio\/jobs\/8470849","postedOn":"2026-12-10T16:45:26-05:00","updatedOn":"2026-12-10T16:45:26-05:00"},{"company":"Versana","title":"Full Stack Software Engineer","location":"Raleigh, NC","link":"https:\/\/jobs.lever.co\/Versana\/9b7c28d4-fcb8-4399-8a88-8f52399abfcb","postedOn":"2026-12-10 22:26:07","updatedOn":"N\/A"},{"company":"Waymo","title":"2027 Summer Intern, MS\/PhD, Vehicle Dynamics Modeling and Simulation","location":"Mountain View, CA, USA ","link":"https:\/\/careers.withwaymo.com\/jobs?gh_jid=8471060","postedOn":"2026-12-10T17:06:38-05:00","updatedOn":"2026-12-10T17:06:38-05:00"}]
+[{"company":"2k","title":"Junior Game Capture Artist","location":"Los Angeles, California, United States; Novato, California, United States","link":"https:\/\/job-boards.greenhouse.io\/2k\/jobs\/8225674003","postedOn":"2026-12-11T22:00:44-05:00","updatedOn":"2026-12-11T22:00:44-05:00"},{"company":"Anduril Industries","title":"Field Software Engineer","location":"Broomfield, Colorado, United States; Fort Collins, Colorado, United States","link":"https:\/\/boards.greenhouse.io\/andurilindustries\/jobs\/5323709007?gh_jid=5323709007","postedOn":"2026-12-11T09:50:39-05:00","updatedOn":"2026-12-11T17:32:28-05:00"},{"company":"Anduril Industries","title":"Trainer, Undersea Dominance","location":"Costa Mesa, California, United States","link":"https:\/\/boards.greenhouse.io\/andurilindustries\/jobs\/5324013007?gh_jid=5324013007","postedOn":"2026-12-11T16:13:16-05:00","updatedOn":"2026-12-11T17:32:28-05:00"},{"company":"Bandwidth","title":"Software Engineer (Developer Relations, SI Integrations)","location":"Raleigh, NC","link":"https:\/\/job-boards.greenhouse.io\/bandwidth\/jobs\/8448193","postedOn":"2026-12-11T08:58:04-05:00","updatedOn":"2026-12-11T08:58:04-05:00"},{"company":"Digital Ocean","title":"Associate Cloud Support Engineer","location":"Austin","link":"https:\/\/www.digitalocean.com\/careers\/position\/apply\/?gh_jid=8351046","postedOn":"2026-12-11T16:24:57-05:00","updatedOn":"2026-12-11T16:24:57-05:00"},{"company":"MongoDB","title":"Software Engineer, Cluster Scalability","location":"British Columbia; Ontario; United States","link":"https:\/\/www.mongodb.com\/careers\/job\/?gh_jid=8416855","postedOn":"2026-12-11T14:19:30-05:00","updatedOn":"2026-12-11T14:19:30-05:00"},{"company":"OpenEye","title":"Software Engineer","location":"Tysons, Virginia","link":"https:\/\/job-boards.greenhouse.io\/alarmcom\/jobs\/8958980002","postedOn":"2026-12-11T15:43:36-05:00","updatedOn":"2026-12-11T15:43:36-05:00"},{"company":"Quantinuum","title":"Internship Opportunities with Quantinuum 2027 - UK\/Germany (copy)","location":"UK London or Cambridge","link":"https:\/\/jobs.eu.lever.co\/quantinuum\/4176f193-f228-407f-8fe5-1ed01c28f43f","postedOn":"2026-12-11 15:48:14","updatedOn":"N\/A"},{"company":"Rescale ","title":"Intern - Software Engineer, Agent Platform","location":"Remote (United States)","link":"https:\/\/jobs.ashbyhq.com\/rescale\/e8cc3cce-efc0-4d25-82a1-da198842248f","postedOn":"2026-12-11T17:18:04.791+00:00","updatedOn":null},{"company":"Roblox","title":"Software Engineer, Identity and Access Management","location":"San Mateo, CA, United States","link":"https:\/\/careers.roblox.com\/jobs\/8402973?gh_jid=8402973","postedOn":"2026-12-11T14:34:51-05:00","updatedOn":"2026-12-11T14:34:51-05:00"},{"company":"Salesforce","title":"Software Engineer","location":"California - San Francisco","link":"https:\/\/salesforce.wd12.myworkdayjobs.com\/en-US\/External_Career_Site\/job\/California---San-Francisco\/Software-Engineer_JR371805","postedOn":"Posted Yesterday","updatedOn":null},{"company":"spacex","title":"New Graduate Software Engineer (Starshield)","location":"Hawthorne, CA","link":"https:\/\/boards.greenhouse.io\/spacex\/jobs\/8743440002?gh_jid=8743440002","postedOn":"2026-12-11T18:28:17-05:00","updatedOn":"2026-12-11T19:03:37-05:00"},{"company":"Truveta","title":"ML PhD Intern - LLMs & Generative AI","location":"Seattle, WA","link":"https:\/\/job-boards.greenhouse.io\/truveta\/jobs\/6290567004","postedOn":"2026-12-11T15:17:03-05:00","updatedOn":"2026-12-11T15:17:03-05:00"},{"company":"Vast","title":"Avionics Test Software Engineer","location":"Long Beach, California, United States","link":"https:\/\/boards.greenhouse.io\/vast\/jobs\/4735675006?gh_jid=4735675006","postedOn":"2026-12-11T16:20:04-05:00","updatedOn":"2026-12-11T16:22:07-05:00"}]
 NEW_JOBS_END
 ERRORS_START
 [ERROR] Abnormal Security: Greenhouse API failed: 404
 [ERROR] Airbyte : Greenhouse API failed: 404
 [ERROR] Allen Control Systems: Greenhouse API failed: 404
 [ERROR] Altera: Ashby API failed - HTTP 404: Not Found
-[ERROR] Ambrook: Lever API failed: https://api.lever.co/v0/postings/ambrook?mode=json - 404
 [ERROR] Amidon Heavy Industries: Ashby API failed - HTTP 404: Not Found
 [ERROR] Annalect : Greenhouse API failed: 404
 [ERROR] Anon: Ashby API failed - HTTP 404: Not Found
 [ERROR] Applied Intuition: Greenhouse API failed: 404
-[ERROR] Ascend Analytics: Greenhouse API failed: 404
+[ERROR] Magna Services of America, Inc: Invalid Workday URL
+[ERROR] Samsung Electronics America, Inc: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] 566 DEPARTMENT OF TOURISM AND RECREATION: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Bread Financial Payments, Inc: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Adobe: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Motorola Solutions, Inc: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Atlas Sand: Greenhouse API failed: 404
+[ERROR] Ascend Analytics: Greenhouse API failed: 404
 [ERROR] Atomicwork Inc: Greenhouse API failed: 404
+[ERROR] Allstate: Workday scraping failed: Expecting value: line 1 column 1 (char 0)
+[ERROR] CrowdStrike, Inc: Workday scraping failed: Expecting value: line 1 column 1 (char 0)
+[ERROR] Atlas Sand: Greenhouse API failed: 404
 [ERROR] Auctane: Greenhouse API failed: 404
 [ERROR] Aurora: Greenhouse API failed: 404
-[ERROR] Allstate: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Magna Services of America, Inc: Invalid Workday URL
-[ERROR] CrowdStrike, Inc: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Samsung Electronics America, Inc: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Motorola Solutions, Inc: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Adobe: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] boomi: Greenhouse API failed: 404
-[ERROR] Breeze Airways: Greenhouse API failed: 404
 [ERROR] Applied Materials: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] ASMLEXT1: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Becton Dickinson’s Integrated Diagnostics Systems: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Breeze Airways: Greenhouse API failed: 404
 [ERROR] athenahealth : Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Autodesk: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Autodesk: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Becton Dickinson’s Integrated Diagnostics Systems: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Canonical: Greenhouse API failed: 404
 [ERROR] Carbon : Greenhouse API failed: 404
-[ERROR] Autodesk: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Cdata: Greenhouse API failed: 404
-[ERROR] BorgWarner: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Bank of Montreal: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Brink: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Chatham Financial: Greenhouse API failed: 404
-[ERROR] Centerfield: Lever API failed: https://api.lever.co/v0/postings/centerfield?mode=json - 404
-[ERROR] Autodesk: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] ASMLEXT1: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] BAH: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Cdata: Greenhouse API failed: 404
+[ERROR] Chatham Financial: Greenhouse API failed: 404
+[ERROR] Bank of Montreal: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Centerfield: Lever API failed: https://api.lever.co/v0/postings/centerfield?mode=json - 404
+[ERROR] BorgWarner: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Brink: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Broadcom : Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] cadence: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Clever: Could not extract Lever company name
 [ERROR] CloudTrucks : Ashby API failed - HTTP 404: Not Found
-[ERROR] Broadcom : Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Codeium: Ashby API failed - HTTP 404: Not Found
-[ERROR] Calix: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] cadence: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Ambrook: Lever API failed: https://api.lever.co/v0/postings/ambrook?mode=json - 404
 [ERROR] careers: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Circle: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Calix: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Chegg: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Dapper Labs: Lever API failed: https://api.lever.co/v0/postings/axiomzen?mode=json - 404
 [ERROR] Ciena: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Demandbase : Greenhouse API failed: 404
+[ERROR] Citi: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Children's Hospital Medical Center: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Chegg: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Digital.ai: Greenhouse API failed: 404
 [ERROR] Ditto: Greenhouse API failed: 404
-[ERROR] EliseAI : Greenhouse API failed: 404
-[ERROR] Citi: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Cohesity: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] CMU: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] EliseAI : Greenhouse API failed: 404
+[ERROR] Circle: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Fetch: Greenhouse API failed: 404
-[ERROR] Early  Warning: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Fortra : Greenhouse API failed: 404
-[ERROR] Concentrix: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Galileo Financial Technologies (Sofi): Greenhouse API failed: 404
 [ERROR] Comcast : Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Elekta: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Fortra : Greenhouse API failed: 404
 [ERROR] Funnel: Breezy API failed: 404
+[ERROR] Galileo Financial Technologies (Sofi): Greenhouse API failed: 404
+[ERROR] Concentrix: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Early  Warning: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Elekta: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Dematic Corp. (ILD-US): Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Grammarly : Greenhouse API failed: 404
-[ERROR] Groq: Greenhouse API failed: 404
-[ERROR] Handshake: Greenhouse API failed: 404
-[ERROR] f5jobs: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Expedia : Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Groq: Greenhouse API failed: 404
+[ERROR] f5jobs: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Handshake: Greenhouse API failed: 404
 [ERROR] flir: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] GE Healthcare: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Hubspot: Greenhouse API failed: 404
 [ERROR] Illumio: Greenhouse API failed: 404
-[ERROR] GE Healthcare: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] genpt: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Jerry: Ashby API failed - HTTP 404: Not Found
 [ERROR] Genesys: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] General Motors LLC: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Jerry: Ashby API failed - HTTP 404: Not Found
 [ERROR] Kalderos: Greenhouse API failed: 404
 [ERROR] Kikoff: Ashby API failed - HTTP 404: Not Found
 [ERROR] Kobie: Greenhouse API failed: 404
+[ERROR] genpt: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Kodiak Robotics: Lever API failed: https://api.lever.co/v0/postings/kodiak?mode=json - 404
 [ERROR] homedepot: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Modernizing Medicine: Greenhouse API failed: 404
 [ERROR] Intel Corporation: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] KLA: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] JDA: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] LexisNexis Risk Solutions: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Modernizing Medicine: Greenhouse API failed: 404
-[ERROR] Merck & Co.: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Micron: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] MKSCareersUniversity: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Morgan Stanley: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Notion: Greenhouse API failed: 404
-[ERROR] netflix: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] LexisNexis Risk Solutions: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Merck & Co.: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] MKSCareersUniversity: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Micron: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] MOOG: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Nike: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] NVIDIA: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Morgan Stanley: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] netflix: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Perplexity AI: Greenhouse API failed: 404
-[ERROR] NVIDIAExternalCareerSite: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] nVent: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Nike: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Play AI: Ashby API failed - HTTP 404: Not Found
-[ERROR] Qumulo: Greenhouse API failed: 404
 [ERROR] Plaid : Lever API failed: https://api.lever.co/v0/postings/plaid?mode=json - 404
-[ERROR] Otis: Workday API failed: HTTP 422 - {"errorCode":"HTTP_422","errorCaseId":"97B638MXIZWSX8","httpStatus":422,"message":"","messageParams":{}}
-[ERROR] Penn Mutual: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] NVIDIA: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] nVent: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Qumulo: Greenhouse API failed: 404
+[ERROR] NVIDIAExternalCareerSite: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Raptor Maps: Lever API failed: https://api.lever.co/v0/postings/RaptorMaps?mode=json - 404
+[ERROR] Otis: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Relativity Space: Greenhouse API failed: 404
 [ERROR] Replicate: Ashby API failed - HTTP 404: Not Found
 [ERROR] Pluralsight: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Penn Mutual: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Prudential Financial: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] radian_external: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Redfin: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Rakuten : Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Saronic: Lever API failed: https://api.lever.co/v0/postings/saronic?mode=json - 404
 [ERROR] Rakuten Marketing LLC: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Rakuten : Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] radian_external: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Saronic: Lever API failed: https://api.lever.co/v0/postings/saronic?mode=json - 404
 [ERROR] Remitly: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Root: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Skydio: Greenhouse API failed: 404
 [ERROR] Robert Half : Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] SabreJobs: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Redfin: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Skydio: Greenhouse API failed: 404
+[ERROR] Root: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Sentry : Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] search: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] SabreJobs: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] searchLFN: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Simons Foundation: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Shipt : Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] search: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Stitch Fix : Greenhouse API failed: 404
-[ERROR] Strong Holdim: Greenhouse API failed: 404
+[ERROR] Snap: Invalid Workday URL
 [ERROR] Story Protocol: Lever API failed: https://api.lever.co/v0/postings/storyprotocol?mode=json - 404
+[ERROR] Shipt : Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Strong Holdim: Greenhouse API failed: 404
 [ERROR] Tandem: Ashby API failed - HTTP 404: Not Found
 [ERROR] TCG Capital: Greenhouse API failed: 404
-[ERROR] Sony AI America Inc: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Snap: Invalid Workday URL
 [ERROR] Solera: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Sony AI America Inc: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] STANDARD & POOR'S FINANCIAL SERVICE: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] State Street: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] The standard: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] TigerGraph : Greenhouse API failed: 404
 [ERROR] The Toro: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] SRK Supplylogix LLC: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] The Walt Disney Company: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] The standard: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] terex: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] TRM labs: Greenhouse API failed: 404
+[ERROR] The Walt Disney Company: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] ThredUp Inc: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Vimeo: Greenhouse API failed: 404
 [ERROR] Ticketmaster : Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Tricentis : Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Travellers: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Tricentis : Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] USAA: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] WeaveGrid: Greenhouse API failed: 404
 [ERROR] WebAI: Greenhouse API failed: 404
-[ERROR] Whatnot: Greenhouse API failed: 404
 [ERROR] Verily: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Whatnot: Greenhouse API failed: 404
 [ERROR] Voya: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Wispr AI: Lever API failed: https://api.lever.co/v0/postings/WisprAI?mode=json - 404
-[ERROR] VSP: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Walmart: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] VSP: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Warner Bros: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Wiley Edge/mthree: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] WEX: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Wispr AI: Lever API failed: https://api.lever.co/v0/postings/WisprAI?mode=json - 404
 [ERROR] Workday: Workday API failed: HTTP 429 - <!DOCTYPE html>
-[ERROR] Workiva: Workday API failed: HTTP 422 - {"errorCode":"HTTP_422","errorCaseId":"1EDE5AMXIZX99M","httpStatus":422,"message":"","messageParams":{}}
-[ERROR] Xylem Services USA LLC: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Workiva: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] yahoo: Workday API failed: HTTP 429 - <!DOCTYPE html>
+[ERROR] Xylem Services USA LLC: Workday API failed: HTTP 429 - <!DOCTYPE html>
 [ERROR] Zoom: Workday API failed: HTTP 429 - <!DOCTYPE html>
 ERRORS_END

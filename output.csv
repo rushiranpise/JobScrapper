@@ -1,16 +1,15 @@
-company,title,location,postedOn,link,updatedOn
-BAH,University - Summer 2027 Quantum Computing Research Intern,"Washington, DC",Posted Yesterday,https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254831,
-BAH,"University - 2027 Summer Games Systems Engineer Intern - Ft. Walton Beach, FL","Fort Walton Beach, FL",Posted Yesterday,https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053,
-BAH,Collective Training Exercise Planner,"Killeen, TX",Posted Yesterday,https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Killeen-TX/Collective-Training-Exercise-Planner_R0255220,
-BAH,"Software Engineer, Mid","Lexington Park, MD",Posted Yesterday,https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-Park-MD/Software-Engineer--Mid_R0255127-1,
-BAH,Data Engineer,"Camp Lejeune, NC",Posted Yesterday,https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Camp-Lejeune-NC/Data-Engineer_R0255097,
-Core Weave,Cloud Infrastructure Engineer,"Dallas, TX / Bellevue, WA / Sunnyvale, CA",2026-12-09T16:06:15-05:00,https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006,2026-12-10T18:06:10-05:00
-nVent,Data Analyst,"Solon, OH, US",Posted 2 Days Ago,https://nvent.wd5.myworkdayjobs.com/en-US/nVent/job/Solon-OH-US/Data-Analyst_R24656,
-PlayStation Global,Developer Support Engineer ,"United States, San Mateo, CA",2026-12-11T01:54:28-05:00,https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6260722004,2026-12-11T02:00:53-05:00
-Pluralsight,Data Scientist,Remote - USA,Posted 2 Days Ago,https://pluralsight.wd1.myworkdayjobs.com/en-US/Careers/job/Remote---USA/Data-Scientist_R0014502-1,
-Roblox,[2027] Data Scientist - PhD Early Career - Economy,"San Mateo, CA, United States",2026-12-10T19:58:22-05:00,https://careers.roblox.com/jobs/8379556?gh_jid=8379556,2026-12-10T19:58:22-05:00
-Roku,"AI Software Engineer, Early Careers","San Jose, California",2026-12-10T20:42:40-05:00,https://www.weareroku.com/jobs/8475677?gh_jid=8475677,2026-12-10T20:42:40-05:00
-Snaplogic,Cloud Platform Architect,United States,2026-12-11 00:08:57,https://jobs.lever.co/snaplogic/7e16d3cb-a3a2-46e5-9e88-4d92a1c8f11b,N/A
-Twilio,Software Engineer (L3),Remote - US,2026-12-10T16:45:26-05:00,https://job-boards.greenhouse.io/twilio/jobs/8470849,2026-12-10T16:45:26-05:00
-Versana,Full Stack Software Engineer,"Raleigh, NC",2026-12-10 22:26:07,https://jobs.lever.co/Versana/9b7c28d4-fcb8-4399-8a88-8f52399abfcb,N/A
-Waymo,"2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation","Mountain View, CA, USA ",2026-12-10T17:06:38-05:00,https://careers.withwaymo.com/jobs?gh_jid=8471060,2026-12-10T17:06:38-05:00
+company,title,location,link,postedOn,updatedOn
+2k,Junior Game Capture Artist,"Los Angeles, California, United States; Novato, California, United States",https://job-boards.greenhouse.io/2k/jobs/8225674003,2026-12-11T22:00:44-05:00,2026-12-11T22:00:44-05:00
+Anduril Industries,Field Software Engineer,"Broomfield, Colorado, United States; Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007,2026-12-11T09:50:39-05:00,2026-12-11T17:32:28-05:00
+Anduril Industries,"Trainer, Undersea Dominance","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5324013007?gh_jid=5324013007,2026-12-11T16:13:16-05:00,2026-12-11T17:32:28-05:00
+Bandwidth,"Software Engineer (Developer Relations, SI Integrations)","Raleigh, NC",https://job-boards.greenhouse.io/bandwidth/jobs/8448193,2026-12-11T08:58:04-05:00,2026-12-11T08:58:04-05:00
+Digital Ocean,Associate Cloud Support Engineer,Austin,https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046,2026-12-11T16:24:57-05:00,2026-12-11T16:24:57-05:00
+MongoDB,"Software Engineer, Cluster Scalability",British Columbia; Ontario; United States,https://www.mongodb.com/careers/job/?gh_jid=8416855,2026-12-11T14:19:30-05:00,2026-12-11T14:19:30-05:00
+OpenEye,Software Engineer,"Tysons, Virginia",https://job-boards.greenhouse.io/alarmcom/jobs/8958980002,2026-12-11T15:43:36-05:00,2026-12-11T15:43:36-05:00
+Quantinuum,Internship Opportunities with Quantinuum 2027 - UK/Germany (copy),UK London or Cambridge,https://jobs.eu.lever.co/quantinuum/4176f193-f228-407f-8fe5-1ed01c28f43f,2026-12-11 15:48:14,N/A
+Rescale ,"Intern - Software Engineer, Agent Platform",Remote (United States),https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f,2026-12-11T17:18:04.791+00:00,
+Roblox,"Software Engineer, Identity and Access Management","San Mateo, CA, United States",https://careers.roblox.com/jobs/8402973?gh_jid=8402973,2026-12-11T14:34:51-05:00,2026-12-11T14:34:51-05:00
+Salesforce,Software Engineer,California - San Francisco,https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805,Posted Yesterday,
+spacex,New Graduate Software Engineer (Starshield),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002,2026-12-11T18:28:17-05:00,2026-12-11T19:03:37-05:00
+Truveta,ML PhD Intern - LLMs & Generative AI,"Seattle, WA",https://job-boards.greenhouse.io/truveta/jobs/6290567004,2026-12-11T15:17:03-05:00,2026-12-11T15:17:03-05:00
+Vast,Avionics Test Software Engineer,"Long Beach, California, United States",https://boards.greenhouse.io/vast/jobs/4735675006?gh_jid=4735675006,2026-12-11T16:20:04-05:00,2026-12-11T16:22:07-05:00
