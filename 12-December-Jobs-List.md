@@ -4,7 +4,53 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-12 20:39:50](#batch-2026-12-12-20-39-50)
 - [Batch at 2026-12-12 02:01:43](#batch-2026-12-12-02-01-43)
+
+<h3 id='batch-2026-12-12-20-39-50'>🕐 Batch at 2026-12-12 20:39:50</h3>
+
+📊 **Total jobs in this batch: 3**
+
+**Per company:**
+- Dematic Corp. (ILD-US): 2 jobs
+- Twilio: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Dematic Corp. (ILD-US)</b></td>
+      <td>Grand Rapids, MI, United States</td>
+      <td>Engineering & Delivery Optimization Co-op Intern</td>
+      <td><a href='https://kiongroup.wd3.myworkdayjobs.com/en-US/KIONGroup/job/Grand-Rapids-MI-United-States/Engineering---Delivery-Optimization-Co-op-Intern_JR-0100355'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Dematic Corp. (ILD-US)</b></td>
+      <td>Henrietta, NY, United States</td>
+      <td>Controls Engineering Intern/Co-Op</td>
+      <td><a href='https://kiongroup.wd3.myworkdayjobs.com/en-US/KIONGroup/job/Henrietta-NY-United-States/Controls-Engineering-Intern-Co-Op_JR-0100104-1'>Apply</a></td>
+      <td>Posted 2 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>Twilio</b></td>
+      <td>Remote - US</td>
+      <td>Software Engineer (L2)</td>
+      <td><a href='https://job-boards.greenhouse.io/twilio/jobs/8476924'>Apply</a></td>
+      <td>Dec 12, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-12-02-01-43'>🕐 Batch at 2026-12-12 02:01:43</h3>
 
@@ -138,4 +184,3 @@
 <table>
 
 ---
-
