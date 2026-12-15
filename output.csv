@@ -1,3 +1,18 @@
-company,title,location,postedOn,link
-NVIDIAExternalCareerSite,Delivery Driver and Material Handler,"US, CA, San Jose",Posted 2 Days Ago,https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-San-Jose/Delivery-Driver-and-Material-Handler_JR2015211
-Prudential Financial,ANALISTA GESTAO CAPITAL PL,"Rio de Janeiro, Brazil",Posted 5 Days Ago,https://pru.wd5.myworkdayjobs.com/en-US/Careers/job/Rio-de-Janeiro-Brazil/ANALISTA-GESTAO-CAPITAL-PL_R-125413
+company,title,location,link,postedOn,updatedOn
+Anduril Industries,2027 Operational Support Specialist Intern,"Quincy, Massachusetts, United States",https://boards.greenhouse.io/andurilindustries/jobs/5291693007?gh_jid=5291693007,2026-12-14T18:35:54-05:00,2026-12-14T18:35:54-05:00
+Anduril Industries,"Algorithm Developer, Tracking Systems","Broomfield, Colorado, United States; Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5326144007?gh_jid=5326144007,2026-12-14T11:45:20-05:00,2026-12-14T11:45:20-05:00
+Anduril Industries,Failure Analysis & Supplier Quality Engineer (Electronics/PCBA),"Broomfield, Colorado, United States; Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5326946007?gh_jid=5326946007,2026-12-14T22:55:43-05:00,2026-12-14T22:55:43-05:00
+Anduril Industries,"Software Engineer, Rust ","Waltham, Massachusetts, United States",https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007,2026-12-14T13:08:14-05:00,2026-12-14T13:08:14-05:00
+Anduril Industries,"Software Engineer, Rust ","Broomfield, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5324107007?gh_jid=5324107007,2026-12-14T13:08:16-05:00,2026-12-14T13:08:16-05:00
+Anduril Industries,"Technical Trainer, Manufacturing Operations","Ashville, Ohio, United States",https://boards.greenhouse.io/andurilindustries/jobs/5321165007?gh_jid=5321165007,2026-12-14T13:10:11-05:00,2026-12-14T13:10:11-05:00
+Appian ,Software Engineer II - Cloud Operations,"McLean, Virginia",https://job-boards.greenhouse.io/appian/jobs/8476867,2026-12-14T09:18:09-05:00,2026-12-14T09:18:09-05:00
+Databricks,AI Engineer – Forward Deployed Engineering (AI FDE),United States,https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002,2026-12-14T16:42:19-05:00,2026-12-14T16:42:19-05:00
+Natera ,Medical Science Liaison Oncology ,US Remote,https://job-boards.greenhouse.io/natera/jobs/6290605004,2026-12-14T16:55:31-05:00,2026-12-14T16:55:31-05:00
+palantir,Full Stack Software Engineer - Sovereign AI Platform,"New York, NY",https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c,2026-12-14 23:59:45,N/A
+Ramp,"Software Engineer, Backend, Billing","New York, NY (HQ)",https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1,2026-12-14T19:33:56.307+00:00,
+Samsara,"Applied Scientist, Safety AI",Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US,https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056,2026-12-14T16:58:07-05:00,2026-12-14T16:58:07-05:00
+SharkNinja,Consumer Insights Analyst - Corded/ Cordless,"Needham, MA, United States",https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736146006,2026-12-14T20:12:01-05:00,2026-12-14T20:12:48-05:00
+spacex,Data Center Technician (TS/SCI),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8986187002?gh_jid=8986187002,2026-12-14T20:10:06-05:00,2026-12-14T20:10:06-05:00
+spacex,"Procurement Specialist, Infrastructure (Supercomputer)","Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8986212002?gh_jid=8986212002,2026-12-14T20:34:41-05:00,2026-12-14T20:34:41-05:00
+Travellers,Cloud Automation Developer,MN - St. Paul,https://travelers.wd5.myworkdayjobs.com/en-US/External/job/MN---St-Paul/Cloud-Automation-Developer_R-54059-1,Posted Yesterday,
+Zscaler,Certification Exam Developer,Remote - USA,https://job-boards.greenhouse.io/zscaler/jobs/5321142007,2026-12-14T11:09:40-05:00,2026-12-14T16:21:56-05:00
