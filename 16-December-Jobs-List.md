@@ -4,8 +4,62 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-16 21:07:14](#batch-2026-12-16-21-07-14)
 - [Batch at 2026-12-16 16:41:33](#batch-2026-12-16-16-41-33)
 - [Batch at 2026-12-16 09:33:51](#batch-2026-12-16-09-33-51)
+
+<h3 id='batch-2026-12-16-21-07-14'>🕐 Batch at 2026-12-16 21:07:14</h3>
+
+📊 **Total jobs in this batch: 4**
+
+**Per company:**
+- USAA: 2 jobs
+- Verily: 1 job
+- Wiley Edge/mthree: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>USAA</b></td>
+      <td>Phoenix Campus (Main)</td>
+      <td>Infrastructure Support Engineer, Mid-Level</td>
+      <td><a href='https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Phoenix-Campus-Main/Infrastructure-Engineer-I_R0123183-1'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>USAA</b></td>
+      <td>Phoenix Campus (Main)</td>
+      <td>Application Support Engineer - Mid Level</td>
+      <td><a href='https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Phoenix-Campus-Main/Application-Support-Engineer---Mid-Level_R0123181'>Apply</a></td>
+      <td>Posted Yesterday</td>
+    </tr>
+    <tr>
+      <td><b>Verily</b></td>
+      <td>Boston, Massachusetts</td>
+      <td>Software Engineer (T2 Workbench)</td>
+      <td><a href='https://verily.wd1.myworkdayjobs.com/en-US/Verily_Careers/job/Boston-Massachusetts/Software-Engineer--T2-Workbench-_REQ-981'>Apply</a></td>
+      <td>Posted 7 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>Wiley Edge/mthree</b></td>
+      <td>St Louis Park, MN, USA</td>
+      <td>Virtual Training and Webinar Producer</td>
+      <td><a href='https://wiley.wd1.myworkdayjobs.com/en-US/wiley_careers/job/St-Louis-Park-MN-USA/Virtual-Training-and-Webinar-Producer_R2601648'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-16-16-41-33'>🕐 Batch at 2026-12-16 16:41:33</h3>
 
@@ -215,7 +269,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-16-09-33-51'>🕐 Batch at 2026-12-16 09:33:51</h3>
 
 📊 **Total jobs in this batch: 10**
