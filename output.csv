@@ -1,6 +1,23 @@
-company,title,location,postedOn,link
-Allstate,Travel Adjuster - Field Estimating - Remote (Central or Mountain Time Zone),USA - TX (Remote),Posted Yesterday,https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---TX-Remote/Travel-Adjuster---Field-Estimating---Remote--Central-or-Mountain-Time-Zone-_R38200-1
-Allstate,Product Engineer - Data & Reporting Engineer,USA - IL (Remote),Posted Yesterday,https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---IL-Remote/Product-Engineer---Data---Reporting-Engineer_R37782-1
-GE Healthcare,V&V Intern,Haifa HEALTHCARE HA IL 2,Posted Yesterday,https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/V-V-Intern_R4051101-1
-General Motors LLC,Software Issue Resolution Team (SW IRT),"Warren, Michigan, United States of America",Posted 2 Days Ago,https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Software-Issue-Resolution-Team--SW-IRT-_JR-202625802
-LexisNexis Risk Solutions,Software Engineer III,"Alpharetta, GA",Posted 3 Days Ago,https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Software-Engineer-III_R121030
+company,title,location,link,postedOn,updatedOn
+Anduril Industries,"Mission Software Engineer, Missiles","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5326065007?gh_jid=5326065007,2026-12-17T14:11:45-05:00,2026-12-17T14:11:45-05:00
+Anduril Industries,"Mission Software Engineer, Robotics ","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007,2026-12-17T14:13:19-05:00,2026-12-17T14:13:19-05:00
+Anduril Industries,"Production Software Engineer, DevOps","Waltham, Massachusetts, United States",https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007,2026-12-17T10:49:19-05:00,2026-12-17T14:08:20-05:00
+Appian ,Solution Engineering Analyst (Dec 2026 Grads),"McLean, Virginia",https://job-boards.greenhouse.io/appian/jobs/8458492,2026-12-17T14:34:39-05:00,2026-12-17T14:34:39-05:00
+Bandwidth,Toddler Teacher,"Raleigh, NC",https://job-boards.greenhouse.io/bandwidth/jobs/8496522,2026-12-17T11:38:47-05:00,2026-12-17T11:38:47-05:00
+DoorDash ,"Applied Scientist, Experimentation — New Graduate PhD","California, CA; San Francisco, CA; Seattle, WA; New York,NY",https://job-boards.greenhouse.io/doordashusa/jobs/8294468,2026-10-17T03:28:44-04:00,2026-12-17T07:25:45-05:00
+Citi,Infrastructure Analyst 2 - C10 - CIUDAD DE MEXICO,Ciudad De Mexico Distrito Federal Mexico,https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Infrastructure-Analyst-2---C10---CIUDAD-DE-MEXICO_261015187-1,Posted Today,
+OpenEye,Software Engineer,"Needham, Massachusetts",https://job-boards.greenhouse.io/alarmcom/jobs/8980964002,2026-12-17T15:46:45-05:00,2026-12-17T15:46:45-05:00
+OpenEye,Software Engineer II ,"Needham, Massachusetts",https://job-boards.greenhouse.io/alarmcom/jobs/8965468002,2026-12-17T15:47:33-05:00,2026-12-17T15:47:33-05:00
+palantir,Software Engineer - Connectivity Platform and Product,"New York, NY",https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b,2026-12-17 14:31:53,N/A
+Rvo health,Data Analyst,Remote- US,https://job-boards.greenhouse.io/rvohealth/jobs/4765429005,2026-12-17T11:03:06-05:00,2026-12-17T11:04:33-05:00
+Schonfeld,2027 Quantitative Research Intern,"Greenwich, Connecticut, United States",https://job-boards.greenhouse.io/schonfeld/jobs/8498386,2026-12-17T15:41:54-05:00,2026-12-17T15:41:54-05:00
+Schonfeld,2027 Software Engineering Intern,"Greenwich, Connecticut, United States",https://job-boards.greenhouse.io/schonfeld/jobs/8498389,2026-12-17T15:42:23-05:00,2026-12-17T15:42:23-05:00
+Scoutm Otors,"Kettering Co-Op, Engineering","Novi, Michigan, United States",https://job-boards.greenhouse.io/scoutmotors/jobs/5330065007,2026-12-17T15:12:40-05:00,2026-12-17T15:12:40-05:00
+Salesforce,Business Development Representative – Data Foundation (New York),New York - New York,https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Business-Development-Representative---Data-Foundation--New-York-_JR370650-1,Posted Today,
+spacex,Software Engineer (Starshield SI),"Washington, DC",https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002,2026-12-17T14:43:37-05:00,2026-12-17T14:43:37-05:00
+STANDARD & POOR'S FINANCIAL SERVICE,"Data Researcher, Data/Content Management","Nashville, TN",https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Nashville-TN/Data-Researcher--Data-Content-Management_333367-1,Posted Yesterday,
+Twitch,"Software Engineer I, Creator Monetization","San Francisco, CA",https://job-boards.greenhouse.io/twitch/jobs/8986120002,2026-12-17T16:23:55-05:00,2026-12-17T16:38:40-05:00
+Xometry,"Data Science Analyst II, Product Analytics","Lexington, KY",https://job-boards.greenhouse.io/xometry/jobs/5330408007,2026-12-17T15:35:18-05:00,2026-12-17T15:35:18-05:00
+Xometry,"Data Science Analyst II, Product Analytics","North Bethesda, MD",https://job-boards.greenhouse.io/xometry/jobs/5330345007,2026-12-17T15:35:08-05:00,2026-12-17T15:35:08-05:00
+Xometry,"Data Science Analyst II, Product Analytics","Waltham, MA",https://job-boards.greenhouse.io/xometry/jobs/5330409007,2026-12-17T15:35:23-05:00,2026-12-17T15:35:23-05:00
+Xometry,"Data Science Analyst II, Product Analytics","Denver, CO",https://job-boards.greenhouse.io/xometry/jobs/5330410007,2026-12-17T15:35:31-05:00,2026-12-17T15:35:31-05:00
