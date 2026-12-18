@@ -1,23 +1,14 @@
-company,title,location,link,postedOn,updatedOn
-Anduril Industries,"Mission Software Engineer, Missiles","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5326065007?gh_jid=5326065007,2026-12-17T14:11:45-05:00,2026-12-17T14:11:45-05:00
-Anduril Industries,"Mission Software Engineer, Robotics ","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007,2026-12-17T14:13:19-05:00,2026-12-17T14:13:19-05:00
-Anduril Industries,"Production Software Engineer, DevOps","Waltham, Massachusetts, United States",https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007,2026-12-17T10:49:19-05:00,2026-12-17T14:08:20-05:00
-Appian ,Solution Engineering Analyst (Dec 2026 Grads),"McLean, Virginia",https://job-boards.greenhouse.io/appian/jobs/8458492,2026-12-17T14:34:39-05:00,2026-12-17T14:34:39-05:00
-Bandwidth,Toddler Teacher,"Raleigh, NC",https://job-boards.greenhouse.io/bandwidth/jobs/8496522,2026-12-17T11:38:47-05:00,2026-12-17T11:38:47-05:00
-DoorDash ,"Applied Scientist, Experimentation — New Graduate PhD","California, CA; San Francisco, CA; Seattle, WA; New York,NY",https://job-boards.greenhouse.io/doordashusa/jobs/8294468,2026-10-17T03:28:44-04:00,2026-12-17T07:25:45-05:00
-Citi,Infrastructure Analyst 2 - C10 - CIUDAD DE MEXICO,Ciudad De Mexico Distrito Federal Mexico,https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Infrastructure-Analyst-2---C10---CIUDAD-DE-MEXICO_261015187-1,Posted Today,
-OpenEye,Software Engineer,"Needham, Massachusetts",https://job-boards.greenhouse.io/alarmcom/jobs/8980964002,2026-12-17T15:46:45-05:00,2026-12-17T15:46:45-05:00
-OpenEye,Software Engineer II ,"Needham, Massachusetts",https://job-boards.greenhouse.io/alarmcom/jobs/8965468002,2026-12-17T15:47:33-05:00,2026-12-17T15:47:33-05:00
-palantir,Software Engineer - Connectivity Platform and Product,"New York, NY",https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b,2026-12-17 14:31:53,N/A
-Rvo health,Data Analyst,Remote- US,https://job-boards.greenhouse.io/rvohealth/jobs/4765429005,2026-12-17T11:03:06-05:00,2026-12-17T11:04:33-05:00
-Schonfeld,2027 Quantitative Research Intern,"Greenwich, Connecticut, United States",https://job-boards.greenhouse.io/schonfeld/jobs/8498386,2026-12-17T15:41:54-05:00,2026-12-17T15:41:54-05:00
-Schonfeld,2027 Software Engineering Intern,"Greenwich, Connecticut, United States",https://job-boards.greenhouse.io/schonfeld/jobs/8498389,2026-12-17T15:42:23-05:00,2026-12-17T15:42:23-05:00
-Scoutm Otors,"Kettering Co-Op, Engineering","Novi, Michigan, United States",https://job-boards.greenhouse.io/scoutmotors/jobs/5330065007,2026-12-17T15:12:40-05:00,2026-12-17T15:12:40-05:00
-Salesforce,Business Development Representative – Data Foundation (New York),New York - New York,https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Business-Development-Representative---Data-Foundation--New-York-_JR370650-1,Posted Today,
-spacex,Software Engineer (Starshield SI),"Washington, DC",https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002,2026-12-17T14:43:37-05:00,2026-12-17T14:43:37-05:00
-STANDARD & POOR'S FINANCIAL SERVICE,"Data Researcher, Data/Content Management","Nashville, TN",https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Nashville-TN/Data-Researcher--Data-Content-Management_333367-1,Posted Yesterday,
-Twitch,"Software Engineer I, Creator Monetization","San Francisco, CA",https://job-boards.greenhouse.io/twitch/jobs/8986120002,2026-12-17T16:23:55-05:00,2026-12-17T16:38:40-05:00
-Xometry,"Data Science Analyst II, Product Analytics","Lexington, KY",https://job-boards.greenhouse.io/xometry/jobs/5330408007,2026-12-17T15:35:18-05:00,2026-12-17T15:35:18-05:00
-Xometry,"Data Science Analyst II, Product Analytics","North Bethesda, MD",https://job-boards.greenhouse.io/xometry/jobs/5330345007,2026-12-17T15:35:08-05:00,2026-12-17T15:35:08-05:00
-Xometry,"Data Science Analyst II, Product Analytics","Waltham, MA",https://job-boards.greenhouse.io/xometry/jobs/5330409007,2026-12-17T15:35:23-05:00,2026-12-17T15:35:23-05:00
-Xometry,"Data Science Analyst II, Product Analytics","Denver, CO",https://job-boards.greenhouse.io/xometry/jobs/5330410007,2026-12-17T15:35:31-05:00,2026-12-17T15:35:31-05:00
+company,title,location,postedOn,link,updatedOn
+"Motorola Solutions, Inc",Intern - Applications Engineer I - Software (Spring 2027),"Los Angeles, CA",Posted Today,https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752,
+"Motorola Solutions, Inc",Android Platform Software Engineering Intern - Summer 2027,"Plantation, FL, More...",Posted Today,https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365,
+Applied Materials,New College Grad - Process Engineer - MS/PhD (Spring 2027),"Santa Clara,CA",Posted Today,https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/New-College-Grad---Process-Engineer---MS-PhD--Winter-2026-_R2636201,
+Applied Materials,Training Program Management,"Austin,TX",Posted Today,https://amat.wd1.myworkdayjobs.com/en-US/External/job/AustinTX/Training-Program-Management_R2635506,
+Applied Materials,"2027 Environmental, Health and Safety / Product Safety Intern (Bachelors/Masters - Multiple Locations)","Santa Clara,CA",Posted Today,https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/XMLNAME-2027-Environmental--Health-and-Safety---Product-Safety-Intern--Bachelors-Masters---Multiple-Locations-_R2635955-1,
+Applied Materials,"Summer 2027 AI/Machine Learning Engineering Intern- Master's/PhD (Santa Clara, CA)","Santa Clara,CA",Posted Yesterday,https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961,
+Applied Materials,Software Engineer,"Santa Clara,CA",Posted Yesterday,https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Software-Engineer_R2629332,
+Databricks,Specialist Solutions Architect - Data Engineering & Warehousing,United States,2026-12-17T21:35:36-05:00,https://databricks.com/company/careers/open-positions/job?gh_jid=8694082002,2026-12-17T21:35:36-05:00
+Roblox,[2027] Analytics Data Product Intern,"San Mateo, CA, United States",2026-12-17T19:23:06-05:00,https://careers.roblox.com/jobs/8347779?gh_jid=8347779,2026-12-17T19:23:06-05:00
+spacex,"AI Tutor, Icelandic - Temporary","Remote, United States",2026-12-02T00:33:08-05:00,https://boards.greenhouse.io/spacex/jobs/8968040002?gh_jid=8968040002,2026-12-17T19:49:21-05:00
+spacex,"Electrical Engineer, Infrastructure (Palo Alto)","Palo Alto, CA",2026-12-17T20:44:30-05:00,https://boards.greenhouse.io/spacex/jobs/8989861002?gh_jid=8989861002,2026-12-17T20:44:30-05:00
+spacex,Software Engineer (Falcon),"Hawthorne, CA",2026-12-17T19:18:02-05:00,https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002,2026-12-17T19:18:02-05:00
+spacex,"Software Engineer, Human Data","Palo Alto, CA",2026-12-17T20:04:03-05:00,https://boards.greenhouse.io/spacex/jobs/8986955002?gh_jid=8986955002,2026-12-17T20:04:03-05:00

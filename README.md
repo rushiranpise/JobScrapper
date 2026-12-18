@@ -4,8 +4,127 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-17 20:35:27](#batch-2026-12-17-20-35-27)
 - [Batch at 2026-12-17 14:47:18](#batch-2026-12-17-14-47-18)
 - [Batch at 2026-12-17 05:11:54](#batch-2026-12-17-05-11-54)
+
+<h3 id='batch-2026-12-17-20-35-27'>🕐 Batch at 2026-12-17 20:35:27</h3>
+
+📊 **Total jobs in this batch: 13**
+
+**Per company:**
+- Motorola Solutions, Inc: 2 jobs
+- Applied Materials: 5 jobs
+- Databricks: 1 job
+- Roblox: 1 job
+- spacex: 4 jobs
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Motorola Solutions, Inc</b></td>
+      <td>Los Angeles, CA</td>
+      <td>Intern - Applications Engineer I - Software (Spring 2027)</td>
+      <td><a href='https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Motorola Solutions, Inc</b></td>
+      <td>Plantation, FL, More...</td>
+      <td>Android Platform Software Engineering Intern - Summer 2027</td>
+      <td><a href='https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Applied Materials</b></td>
+      <td>Santa Clara,CA</td>
+      <td>New College Grad - Process Engineer - MS/PhD (Spring 2027)</td>
+      <td><a href='https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/New-College-Grad---Process-Engineer---MS-PhD--Winter-2026-_R2636201'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Applied Materials</b></td>
+      <td>Austin,TX</td>
+      <td>Training Program Management</td>
+      <td><a href='https://amat.wd1.myworkdayjobs.com/en-US/External/job/AustinTX/Training-Program-Management_R2635506'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Applied Materials</b></td>
+      <td>Santa Clara,CA</td>
+      <td>2027 Environmental, Health and Safety / Product Safety Intern (Bachelors/Masters - Multiple Locations)</td>
+      <td><a href='https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/XMLNAME-2027-Environmental--Health-and-Safety---Product-Safety-Intern--Bachelors-Masters---Multiple-Locations-_R2635955-1'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Applied Materials</b></td>
+      <td>Santa Clara,CA</td>
+      <td>Summer 2027 AI/Machine Learning Engineering Intern- Master's/PhD (Santa Clara, CA)</td>
+      <td><a href='https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961'>Apply</a></td>
+      <td>Posted Yesterday</td>
+    </tr>
+    <tr>
+      <td><b>Applied Materials</b></td>
+      <td>Santa Clara,CA</td>
+      <td>Software Engineer</td>
+      <td><a href='https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Software-Engineer_R2629332'>Apply</a></td>
+      <td>Posted Yesterday</td>
+    </tr>
+    <tr>
+      <td><b>Databricks</b></td>
+      <td>United States</td>
+      <td>Specialist Solutions Architect - Data Engineering & Warehousing</td>
+      <td><a href='https://databricks.com/company/careers/open-positions/job?gh_jid=8694082002'>Apply</a></td>
+      <td>Dec 17, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Roblox</b></td>
+      <td>San Mateo, CA, United States</td>
+      <td>[2027] Analytics Data Product Intern</td>
+      <td><a href='https://careers.roblox.com/jobs/8347779?gh_jid=8347779'>Apply</a></td>
+      <td>Dec 17, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Remote, United States</td>
+      <td>AI Tutor, Icelandic - Temporary</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8968040002?gh_jid=8968040002'>Apply</a></td>
+      <td>Dec 02, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Palo Alto, CA</td>
+      <td>Electrical Engineer, Infrastructure (Palo Alto)</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8989861002?gh_jid=8989861002'>Apply</a></td>
+      <td>Dec 17, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Hawthorne, CA</td>
+      <td>Software Engineer (Falcon)</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002'>Apply</a></td>
+      <td>Dec 17, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Palo Alto, CA</td>
+      <td>Software Engineer, Human Data</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8986955002?gh_jid=8986955002'>Apply</a></td>
+      <td>Dec 17, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-17-14-47-18'>🕐 Batch at 2026-12-17 14:47:18</h3>
 
@@ -197,7 +316,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-17-05-11-54'>🕐 Batch at 2026-12-17 05:11:54</h3>
 
 📊 **Total jobs in this batch: 5**
