@@ -4,7 +4,38 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-19 13:52:50](#batch-2026-12-19-13-52-50)
 - [Batch at 2026-12-19 09:27:39](#batch-2026-12-19-09-27-39)
+
+<h3 id='batch-2026-12-19-13-52-50'>🕐 Batch at 2026-12-19 13:52:50</h3>
+
+📊 **Total jobs in this batch: 1**
+
+**Per company:**
+- Broadcom : 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Broadcom </b></td>
+      <td>USA-IL Lisle Warrenville Road</td>
+      <td>R&D Software Development Engineer in Test (SDET)</td>
+      <td><a href='https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-IL-Lisle-Warrenville-Road/R-D-Software-Development-Engineer-in-Test--SDET-_R028250'>Apply</a></td>
+      <td>Posted 4 Days Ago</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-19-09-27-39'>🕐 Batch at 2026-12-19 09:27:39</h3>
 
@@ -72,4 +103,3 @@
 <table>
 
 ---
-
