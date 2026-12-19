@@ -4,8 +4,63 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-18 20:30:07](#batch-2026-12-18-20-30-07)
 - [Batch at 2026-12-18 14:35:48](#batch-2026-12-18-14-35-48)
 - [Batch at 2026-12-18 10:19:12](#batch-2026-12-18-10-19-12)
+
+<h3 id='batch-2026-12-18-20-30-07'>🕐 Batch at 2026-12-18 20:30:07</h3>
+
+📊 **Total jobs in this batch: 4**
+
+**Per company:**
+- Anduril Industries: 1 job
+- Salesforce: 1 job
+- Twitch: 1 job
+- Xylem Services USA LLC: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Quonset, Rhode Island, United States</td>
+      <td>Production Application Engineering</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5331573007?gh_jid=5331573007'>Apply</a></td>
+      <td>Dec 18, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Salesforce</b></td>
+      <td>California - San Francisco</td>
+      <td>Software Engineering LMTS</td>
+      <td><a href='https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR373317'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Twitch</b></td>
+      <td>San Francisco, CA</td>
+      <td>Software Engineer I, Product Engineering - Discovery & Recommendations</td>
+      <td><a href='https://job-boards.greenhouse.io/twitch/jobs/8993679002'>Apply</a></td>
+      <td>Dec 18, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Xylem Services USA LLC</b></td>
+      <td>Morton Grove, Illinois</td>
+      <td>Application Engineer</td>
+      <td><a href='https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Morton-Grove-Illinois/Application-Engineer_R51936'>Apply</a></td>
+      <td>Posted 2 Days Ago</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-18-14-35-48'>🕐 Batch at 2026-12-18 14:35:48</h3>
 
@@ -105,7 +160,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-18-10-19-12'>🕐 Batch at 2026-12-18 10:19:12</h3>
 
 📊 **Total jobs in this batch: 8**
