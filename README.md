@@ -4,7 +4,96 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-22 15:47:13](#batch-2026-12-22-15-47-13)
 - [Batch at 2026-12-22 06:23:29](#batch-2026-12-22-06-23-29)
+
+<h3 id='batch-2026-12-22-15-47-13'>🕐 Batch at 2026-12-22 15:47:13</h3>
+
+📊 **Total jobs in this batch: 9**
+
+**Per company:**
+- Anduril Industries: 7 jobs
+- Salesforce: 1 job
+- Waymo: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Broomfield, Colorado, United States; Fort Collins, Colorado, United States</td>
+      <td>Algorithm Developer, Tracking Systems</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5335034007?gh_jid=5335034007'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Broomfield, Colorado, United States; Fort Collins, Colorado, United States</td>
+      <td>Scientific Software Engineer</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5335044007?gh_jid=5335044007'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Broomfield, Colorado, United States; Fort Collins, Colorado, United States</td>
+      <td>Scientific Software Engineer</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5335058007?gh_jid=5335058007'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Broomfield, Colorado, United States; Fort Collins, Colorado, United States</td>
+      <td>Software Engineer, Battlespace Awareness</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5335065007?gh_jid=5335065007'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Broomfield, Colorado, United States; Fort Collins, Colorado, United States</td>
+      <td>Software Engineer, Sensor Fusion</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5335073007?gh_jid=5335073007'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Broomfield, Colorado, United States; Fort Collins, Colorado, United States</td>
+      <td>Software Engineer, Target Tracking</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5335051007?gh_jid=5335051007'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Broomfield, Colorado, United States; Fort Collins, Colorado, United States</td>
+      <td>Software Engineer, Tracking</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5335053007?gh_jid=5335053007'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Salesforce</b></td>
+      <td>California - San Francisco</td>
+      <td>Summer 2027 Intern - Slack Research, Undergrad</td>
+      <td><a href='https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Waymo</b></td>
+      <td>Mountain View, California</td>
+      <td>2027 Summer Intern,  MS/PhD, Machine Learning Intern</td>
+      <td><a href='https://careers.withwaymo.com/jobs?gh_jid=8508232'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-22-06-23-29'>🕐 Batch at 2026-12-22 06:23:29</h3>
 
@@ -78,4 +167,3 @@
 <table>
 
 ---
-
