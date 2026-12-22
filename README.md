@@ -4,8 +4,78 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-21 22:32:01](#batch-2026-12-21-22-32-01)
 - [Batch at 2026-12-21 17:04:08](#batch-2026-12-21-17-04-08)
 - [Batch at 2026-12-21 07:02:33](#batch-2026-12-21-07-02-33)
+
+<h3 id='batch-2026-12-21-22-32-01'>🕐 Batch at 2026-12-21 22:32:01</h3>
+
+📊 **Total jobs in this batch: 6**
+
+**Per company:**
+- Broadcom : 1 job
+- Becton Dickinson’s Integrated Diagnostics Systems: 1 job
+- MOOG: 2 jobs
+- Remitly: 1 job
+- Waymo: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Broadcom </b></td>
+      <td>USA-CA San Jose Innovation Drive</td>
+      <td>R&D Engineer Software</td>
+      <td><a href='https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-CA-San-Jose-Innovation-Drive/R-D-Engineer-Software_R028359-1'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Becton Dickinson’s Integrated Diagnostics Systems</b></td>
+      <td>USA CT - Canaan</td>
+      <td>C Crew 10ml/5ml Machine Operator - Days</td>
+      <td><a href='https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-CT---Canaan/C-Crew-10ml-5ml-Machine-Operator_R-561128-1'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>MOOG</b></td>
+      <td>Buffalo, NY</td>
+      <td>Intern, EHS</td>
+      <td><a href='https://moog.wd5.myworkdayjobs.com/en-US/MOOG_External_Career_Site/job/Buffalo-NY/Intern--EHS_R-26-22181'>Apply</a></td>
+      <td>Posted 3 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>MOOG</b></td>
+      <td>Buffalo, NY</td>
+      <td>Intern, Product Engineering</td>
+      <td><a href='https://moog.wd5.myworkdayjobs.com/en-US/MOOG_External_Career_Site/job/Buffalo-NY/Intern--Product-Engineering_R-26-21961'>Apply</a></td>
+      <td>Posted 3 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>Remitly</b></td>
+      <td>Seattle, Washington United States</td>
+      <td>Software Development Engineer II, New Markets</td>
+      <td><a href='https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--New-Markets_R_107142'>Apply</a></td>
+      <td>Posted 3 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>Waymo</b></td>
+      <td>Mountain View, CA, USA</td>
+      <td>Software Engineer, Motion Control</td>
+      <td><a href='https://careers.withwaymo.com/jobs?gh_jid=8504748'>Apply</a></td>
+      <td>Dec 21, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-21-17-04-08'>🕐 Batch at 2026-12-21 17:04:08</h3>
 
@@ -207,7 +277,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-21-07-02-33'>🕐 Batch at 2026-12-21 07:02:33</h3>
 
 📊 **Total jobs in this batch: 1**

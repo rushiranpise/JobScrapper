@@ -1,25 +1,7 @@
-company,title,location,link,postedOn,updatedOn
-Airbnb,"Data Science Intern, Guest & Host (PhD)","San Francisco, CA",https://careers.airbnb.com/positions/8506861?gh_jid=8506861,2026-12-21T13:43:22-05:00,2026-12-21T13:43:22-05:00
-Anduril Industries,Software Engineer ,"Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5333446007?gh_jid=5333446007,2026-12-21T13:00:00-05:00,2026-12-21T13:00:00-05:00
-Anduril Industries,"Sustaining Hardware Engineer, Imaging ","Waltham, Massachusetts, United States",https://boards.greenhouse.io/andurilindustries/jobs/5333045007?gh_jid=5333045007,2026-12-21T09:59:16-05:00,2026-12-21T10:08:05-05:00
-566 DEPARTMENT OF TOURISM AND RECREATION,Executive Liaison and Operations Coordinator,Oklahoma County,https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Executive-Liaison-and-Operations-Coordinator_JR68863,Posted Today,
-566 DEPARTMENT OF TOURISM AND RECREATION,"Physical Therapist I, II, III",Oklahoma County,https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Physical-Therapist-I--II--III_JR69293,Posted Today,
-566 DEPARTMENT OF TOURISM AND RECREATION,"Occupational Therapist I, II, III",Oklahoma County,https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Occupational-Therapist-I--II--III_JR69291,Posted Today,
-566 DEPARTMENT OF TOURISM AND RECREATION,Correctional Training Officer,Muskogee County,https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Muskogee-County/Correctional-Training-Officer_JR68544-1,Posted 3 Days Ago,
-566 DEPARTMENT OF TOURISM AND RECREATION,Correctional Training Officer,Muskogee County,https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Muskogee-County/Correctional-Training-Officer_JR68565,Posted 3 Days Ago,
-Applied Materials,CW- Material Handler II,"Austin,TX",https://amat.wd1.myworkdayjobs.com/en-US/External/job/AustinTX/CW--Material-Handler-II_R2635979,Posted Today,
-Applied Materials,CW- Material Handler II,"Austin,TX",https://amat.wd1.myworkdayjobs.com/en-US/External/job/AustinTX/CW--Material-Handler-II_R2635980,Posted Today,
-Applied Materials,CW- Material Handler II,"Austin,TX",https://amat.wd1.myworkdayjobs.com/en-US/External/job/AustinTX/CW--Material-Handler-II_R2635967-1,Posted Today,
-Applied Materials,Material Handler lll (O3),"Austin,TX",https://amat.wd1.myworkdayjobs.com/en-US/External/job/AustinTX/Material-Handler-lll--O3-_R2635624-1,Posted Today,
-Citi,Banamex: Analista Junior – Onboarding Productos Markets,Ciudad De Mexico Distrito Federal Mexico,https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex--Analista-Junior---Onboarding-Productos-Markets_261015561,Posted Today,
-Citi,BANAMEX - Data Power BI,Ciudad De Mexico Distrito Federal Mexico,https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX---Data-Power-BI_261015562-1,Posted Today,
-Intradiem,Application Deployment Engineer,"Remote, US",https://job-boards.greenhouse.io/intradiem/jobs/4737805006,2026-12-21T12:50:40-05:00,2026-12-21T12:50:40-05:00
-Samsara,"Specialist Seller, Smart Trailers (Enterprise Core)",Remote - US,https://www.samsara.com/company/careers/roles/8507530?gh_jid=8507530,2026-12-21T17:40:08-05:00,2026-12-21T18:04:41-05:00
-Samsara,"Specialist Seller, Smart Trailers (Enterprise Select+)",Remote - US,https://www.samsara.com/company/careers/roles/8507532?gh_jid=8507532,2026-12-21T17:49:16-05:00,2026-12-21T18:02:30-05:00
-SharkNinja,Product Developer - Home Environment,"Needham, MA, United States",https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4737545006,2026-12-21T15:47:01-05:00,2026-12-21T15:48:06-05:00
-SharkNinja,"Summer 2027: Product Development Intern, Ninja (May to August)","Needham, MA, United States",https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006,2026-12-21T09:21:07-05:00,2026-12-21T09:21:07-05:00
-Salesforce,Software Engineer,New York - New York,https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Software-Engineering_JR373412,Posted Today,
-spacex,CAD Specialist – Power & Infrastructure ,"Southaven, MS",https://boards.greenhouse.io/spacex/jobs/8994649002?gh_jid=8994649002,2026-12-21T18:44:12-05:00,2026-12-21T18:44:12-05:00
-spacex,CAD Specialist – Power & Infrastructure ,"Memphis, TN",https://boards.greenhouse.io/spacex/jobs/8994647002?gh_jid=8994647002,2026-12-21T18:44:10-05:00,2026-12-21T18:44:10-05:00
-spacex,Data Infrastructure Operations Specialist II (Starlink),"Palo Alto, CA",https://boards.greenhouse.io/spacex/jobs/8995309002?gh_jid=8995309002,2026-12-21T10:30:46-05:00,2026-12-21T10:30:46-05:00
-Verkada ,Hardware Engineer (Summer Co-Op 2027),"San Mateo, CA United States",https://job-boards.greenhouse.io/verkada/jobs/5331186007,2026-12-21T18:28:34-05:00,2026-12-21T18:28:34-05:00
+company,title,location,postedOn,link,updatedOn
+Broadcom ,R&D Engineer Software,USA-CA San Jose Innovation Drive,Posted Today,https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-CA-San-Jose-Innovation-Drive/R-D-Engineer-Software_R028359-1,
+Becton Dickinson’s Integrated Diagnostics Systems,C Crew 10ml/5ml Machine Operator - Days,USA CT - Canaan,Posted Today,https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-CT---Canaan/C-Crew-10ml-5ml-Machine-Operator_R-561128-1,
+MOOG,"Intern, EHS","Buffalo, NY",Posted 3 Days Ago,https://moog.wd5.myworkdayjobs.com/en-US/MOOG_External_Career_Site/job/Buffalo-NY/Intern--EHS_R-26-22181,
+MOOG,"Intern, Product Engineering","Buffalo, NY",Posted 3 Days Ago,https://moog.wd5.myworkdayjobs.com/en-US/MOOG_External_Career_Site/job/Buffalo-NY/Intern--Product-Engineering_R-26-21961,
+Remitly,"Software Development Engineer II, New Markets","Seattle, Washington United States",Posted 3 Days Ago,https://remitly.wd5.myworkdayjobs.com/en-US/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--New-Markets_R_107142,
+Waymo,"Software Engineer, Motion Control","Mountain View, CA, USA",2026-12-21T18:59:36-05:00,https://careers.withwaymo.com/jobs?gh_jid=8504748,2026-12-21T18:59:36-05:00
