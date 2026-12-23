@@ -4,8 +4,63 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-22 21:23:18](#batch-2026-12-22-21-23-18)
 - [Batch at 2026-12-22 15:47:13](#batch-2026-12-22-15-47-13)
 - [Batch at 2026-12-22 06:23:29](#batch-2026-12-22-06-23-29)
+
+<h3 id='batch-2026-12-22-21-23-18'>🕐 Batch at 2026-12-22 21:23:18</h3>
+
+📊 **Total jobs in this batch: 4**
+
+**Per company:**
+- Chime: 1 job
+- Samsun Gresearchamericainternship: 1 job
+- terex: 1 job
+- Twilio: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Chime</b></td>
+      <td>San Francisco, CA, USA</td>
+      <td>Software Engineer, Membership Experience</td>
+      <td><a href='https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Samsun Gresearchamericainternship</b></td>
+      <td>665 Clyde Avenue, Mountain View,  CA, USA</td>
+      <td>2027 Summer Intern, SoC Modeling</td>
+      <td><a href='https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+    <tr>
+      <td><b>terex</b></td>
+      <td>US-OH Grove City V01</td>
+      <td>Painter II</td>
+      <td><a href='https://terex.wd1.myworkdayjobs.com/en-US/terexcareers/job/US-OH-Grove-City-V01/Painter-II_REQ-15838'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Twilio</b></td>
+      <td>Remote - US</td>
+      <td>Software Engineer (L3)</td>
+      <td><a href='https://job-boards.greenhouse.io/twilio/jobs/8476928'>Apply</a></td>
+      <td>Dec 22, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-22-15-47-13'>🕐 Batch at 2026-12-22 15:47:13</h3>
 
@@ -94,7 +149,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-22-06-23-29'>🕐 Batch at 2026-12-22 06:23:29</h3>
 
 📊 **Total jobs in this batch: 7**
