@@ -4,8 +4,47 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-23 21:30:31](#batch-2026-12-23-21-30-31)
 - [Batch at 2026-12-23 15:35:05](#batch-2026-12-23-15-35-05)
 - [Batch at 2026-12-23 06:03:31](#batch-2026-12-23-06-03-31)
+
+<h3 id='batch-2026-12-23-21-30-31'>🕐 Batch at 2026-12-23 21:30:31</h3>
+
+📊 **Total jobs in this batch: 2**
+
+**Per company:**
+- careers: 1 job
+- Travellers: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>careers</b></td>
+      <td>Bothell, WA USA</td>
+      <td>Software Engineering Co-Op</td>
+      <td><a href='https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Travellers</b></td>
+      <td>CT - Hartford</td>
+      <td>Data Engineer I (Databricks , AWS , AI)</td>
+      <td><a href='https://travelers.wd5.myworkdayjobs.com/en-US/External/job/CT---Hartford/Data-Engineer-I--Databricks---AWS---AI-_R-54250'>Apply</a></td>
+      <td>Posted 6 Days Ago</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-23-15-35-05'>🕐 Batch at 2026-12-23 15:35:05</h3>
 
@@ -122,7 +161,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-23-06-03-31'>🕐 Batch at 2026-12-23 06:03:31</h3>
 
 📊 **Total jobs in this batch: 3**
