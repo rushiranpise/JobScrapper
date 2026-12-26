@@ -4,8 +4,69 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-25 21:07:33](#batch-2026-12-25-21-07-33)
 - [Batch at 2026-12-25 15:28:10](#batch-2026-12-25-15-28-10)
 - [Batch at 2026-12-25 06:01:16](#batch-2026-12-25-06-01-16)
+
+<h3 id='batch-2026-12-25-21-07-33'>🕐 Batch at 2026-12-25 21:07:33</h3>
+
+📊 **Total jobs in this batch: 5**
+
+**Per company:**
+- CrowdStrike, Inc: 1 job
+- Motorola Solutions, Inc: 1 job
+- BAH: 3 jobs
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>CrowdStrike, Inc</b></td>
+      <td>USA - Remote</td>
+      <td>Professional Services Technical Operations Engineer- Agentic AI (Remote)</td>
+      <td><a href='https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30948'>Apply</a></td>
+      <td>Posted Yesterday</td>
+    </tr>
+    <tr>
+      <td><b>Motorola Solutions, Inc</b></td>
+      <td>Schaumburg, IL</td>
+      <td>Data Scientist (Summer 2027 Internship)</td>
+      <td><a href='https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914'>Apply</a></td>
+      <td>Posted 2 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>BAH</b></td>
+      <td>Rome, NY</td>
+      <td>DevOps Platform Engineer</td>
+      <td><a href='https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Rome-NY/DevOps-Platform-Engineer_R0255822'>Apply</a></td>
+      <td>Posted Yesterday</td>
+    </tr>
+    <tr>
+      <td><b>BAH</b></td>
+      <td>Warner Robins, GA</td>
+      <td>Datalink Engineer</td>
+      <td><a href='https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Warner-Robins-GA/Datalink-Engineer_R0255944'>Apply</a></td>
+      <td>Posted 2 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>BAH</b></td>
+      <td>McLean, VA</td>
+      <td>Financial Data Scientist</td>
+      <td><a href='https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/Financial-Data-Scientist_R0255939'>Apply</a></td>
+      <td>Posted 2 Days Ago</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-25-15-28-10'>🕐 Batch at 2026-12-25 15:28:10</h3>
 
@@ -36,7 +97,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-25-06-01-16'>🕐 Batch at 2026-12-25 06:01:16</h3>
 
 📊 **Total jobs in this batch: 8**
