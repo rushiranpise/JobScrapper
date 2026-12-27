@@ -4,7 +4,38 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-27 14:52:25](#batch-2026-12-27-14-52-25)
 - [Batch at 2026-12-27 05:34:03](#batch-2026-12-27-05-34-03)
+
+<h3 id='batch-2026-12-27-14-52-25'>🕐 Batch at 2026-12-27 14:52:25</h3>
+
+📊 **Total jobs in this batch: 1**
+
+**Per company:**
+- BorgWarner: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>BorgWarner</b></td>
+      <td>Seneca - South Carolina - USA</td>
+      <td>Material Handler /PC&L Associate (Plant) – 1st Shift</td>
+      <td><a href='https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers/job/Seneca---South-Carolina---USA/Material-Handler--PC-L-Associate--Plant----1st-Shift_R2026-4584-1'>Apply</a></td>
+      <td>Posted 6 Days Ago</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-27-05-34-03'>🕐 Batch at 2026-12-27 05:34:03</h3>
 
@@ -64,4 +95,3 @@
 <table>
 
 ---
-
