@@ -4,8 +4,60 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-27 21:13:42](#batch-2026-12-27-21-13-42)
 - [Batch at 2026-12-27 14:52:25](#batch-2026-12-27-14-52-25)
 - [Batch at 2026-12-27 05:34:03](#batch-2026-12-27-05-34-03)
+
+<h3 id='batch-2026-12-27-21-13-42'>🕐 Batch at 2026-12-27 21:13:42</h3>
+
+📊 **Total jobs in this batch: 4**
+
+**Per company:**
+- ASMLEXT1: 4 jobs
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>ASMLEXT1</b></td>
+      <td>Wilton, CT, USA</td>
+      <td>Internship- Logistics Time Studies</td>
+      <td><a href='https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/Wilton-CT-USA/Internship--Logistics-Time-Studies_J-00362150'>Apply</a></td>
+      <td>Posted 2 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>ASMLEXT1</b></td>
+      <td>Wilton, CT, USA</td>
+      <td>Internship - Logistics Time Studies</td>
+      <td><a href='https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147'>Apply</a></td>
+      <td>Posted 2 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>ASMLEXT1</b></td>
+      <td>Wilton, CT, USA</td>
+      <td>Internship - Production Engineer</td>
+      <td><a href='https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360922'>Apply</a></td>
+      <td>Posted 3 Days Ago</td>
+    </tr>
+    <tr>
+      <td><b>ASMLEXT1</b></td>
+      <td>Wilton, CT, USA</td>
+      <td>Internship - Society & Community Engagement</td>
+      <td><a href='https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/Wilton-CT-USA/Internship---Society---Community-Engagement_J-00361979'>Apply</a></td>
+      <td>Posted 3 Days Ago</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-27-14-52-25'>🕐 Batch at 2026-12-27 14:52:25</h3>
 
@@ -36,7 +88,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-27-05-34-03'>🕐 Batch at 2026-12-27 05:34:03</h3>
 
 📊 **Total jobs in this batch: 5**
