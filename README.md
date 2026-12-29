@@ -1,23 +1,22 @@
-# 📢 Job Listings for December 28, 2026
+# 📢 Job Listings for December 29, 2026
 
 > New software engineering jobs discovered hourly. Latest batches appear first.
 
 ## 📑 Batch Index
 
-- [Batch at 2026-12-28 18:31:23](#batch-2026-12-28-18-31-23)
+- [Batch at 2026-12-29 16:05:17](#batch-2026-12-29-16-05-17)
 
-<h3 id='batch-2026-12-28-18-31-23'>🕐 Batch at 2026-12-28 18:31:23</h3>
+<h3 id='batch-2026-12-29-16-05-17'>🕐 Batch at 2026-12-29 16:05:17</h3>
 
-📊 **Total jobs in this batch: 12**
+📊 **Total jobs in this batch: 19**
 
 **Per company:**
-- Anduril Industries: 3 jobs
-- Empower: 1 job
-- NVIDIAExternalCareerSite: 2 jobs
-- spacex: 2 jobs
-- Vast: 1 job
-- Verkada : 1 job
-- Workday: 2 jobs
+- ASMLEXT1: 2 jobs
+- Esri: 13 jobs
+- flir: 1 job
+- Natera : 1 job
+- spacex: 1 job
+- Woven: 1 job
 
 <table>
   <thead>
@@ -31,88 +30,137 @@
   </thead>
   <tbody>
     <tr>
-      <td><b>Anduril Industries</b></td>
-      <td>Fort Collins, Colorado, United States</td>
-      <td>Failure Analysis & Supplier Quality Engineer (Electronics/PCBA)</td>
-      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5338907007?gh_jid=5338907007'>Apply</a></td>
-      <td>Dec 28, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Anduril Industries</b></td>
-      <td>Fort Collins, Colorado, United States</td>
-      <td>Production Software Engineer, Radar Systems</td>
-      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007'>Apply</a></td>
-      <td>Dec 28, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Anduril Industries</b></td>
-      <td>Fort Collins, Colorado, United States</td>
-      <td>Software Production Engineer, Radar Systems</td>
-      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5338887007?gh_jid=5338887007'>Apply</a></td>
-      <td>Dec 28, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Empower</b></td>
-      <td>CT Hartford</td>
-      <td>Summer 2027 Intern - Supervision</td>
-      <td><a href='https://empower.wd12.myworkdayjobs.com/en-US/empower/job/CT-Hartford/Summer-2027-Intern---Supervision_R0064408'>Apply</a></td>
+      <td><b>ASMLEXT1</b></td>
+      <td>N Phoenix, AZ, USA</td>
+      <td>Upgrade Install and Relocation Engineer</td>
+      <td><a href='https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/N-Phoenix-AZ-USA/Upgrade-Install-and-Relocation-Engineer_J-00361187'>Apply</a></td>
       <td>Posted Today</td>
     </tr>
     <tr>
-      <td><b>NVIDIAExternalCareerSite</b></td>
-      <td>US, CA, Santa Clara</td>
-      <td>AI Research Scientist - New College Grad 2027</td>
-      <td><a href='https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405'>Apply</a></td>
+      <td><b>ASMLEXT1</b></td>
+      <td>Austin, TX, USA</td>
+      <td>Upgrade Install and Relocation Engineer</td>
+      <td><a href='https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/Austin-TX-USA/Upgrade-Install-and-Relocation-Engineer_J-00361185'>Apply</a></td>
+      <td>Posted Yesterday</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>St. Louis, MO - Globe</td>
+      <td>Application Developer - JavaScript</td>
+      <td><a href='https://www.esri.com/careers/5317762007?gh_jid=5317762007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Redlands, CA</td>
+      <td>Application Developer - JavaScript</td>
+      <td><a href='https://www.esri.com/careers/5317760007?gh_jid=5317760007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Philadelphia, PA</td>
+      <td>Application Developer - JavaScript</td>
+      <td><a href='https://www.esri.com/careers/5317757007?gh_jid=5317757007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Olympia, WA</td>
+      <td>Application Developer - JavaScript</td>
+      <td><a href='https://www.esri.com/careers/5317756007?gh_jid=5317756007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Minneapolis, MN</td>
+      <td>Application Developer - JavaScript</td>
+      <td><a href='https://www.esri.com/careers/5317755007?gh_jid=5317755007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Denver, CO - Louisville</td>
+      <td>Application Developer - JavaScript</td>
+      <td><a href='https://www.esri.com/careers/5317754007?gh_jid=5317754007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Charlotte, NC - Ballantyne</td>
+      <td>Application Developer - JavaScript</td>
+      <td><a href='https://www.esri.com/careers/5317732007?gh_jid=5317732007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Vienna, Virginia, United States</td>
+      <td>Application Developer - JavaScript</td>
+      <td><a href='https://www.esri.com/careers/5317763007?gh_jid=5317763007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>San Antonio, TX</td>
+      <td>Application Developer - JavaScript</td>
+      <td><a href='https://www.esri.com/careers/5317761007?gh_jid=5317761007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>San Antonio, TX</td>
+      <td>GIS Solution Engineer - Infrastructure</td>
+      <td><a href='https://www.esri.com/careers/5329574007?gh_jid=5329574007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Charlotte, NC - Ballantyne</td>
+      <td>GIS Solution Engineer - Infrastructure</td>
+      <td><a href='https://www.esri.com/careers/5329576007?gh_jid=5329576007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Denver, CO - Louisville</td>
+      <td>GIS Solution Engineer - Infrastructure</td>
+      <td><a href='https://www.esri.com/careers/5329575007?gh_jid=5329575007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Esri</b></td>
+      <td>Redlands, CA</td>
+      <td>GIS Solution Engineer - Infrastructure</td>
+      <td><a href='https://www.esri.com/careers/5329556007?gh_jid=5329556007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>flir</b></td>
+      <td>US - Woodridge, IL</td>
+      <td>College Intern - Technical</td>
+      <td><a href='https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433'>Apply</a></td>
       <td>Posted Today</td>
     </tr>
     <tr>
-      <td><b>NVIDIAExternalCareerSite</b></td>
-      <td>US, CA, Santa Clara</td>
-      <td>Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027</td>
-      <td><a href='https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420'>Apply</a></td>
-      <td>Posted Today</td>
+      <td><b>Natera </b></td>
+      <td>US Remote</td>
+      <td>Software Engineer III, Women's Health</td>
+      <td><a href='https://job-boards.greenhouse.io/natera/jobs/6239914004'>Apply</a></td>
+      <td>Nov 04, 2026</td>
     </tr>
     <tr>
       <td><b>spacex</b></td>
-      <td>Hawthorne, CA</td>
-      <td>Data Center Facilities Technician</td>
-      <td><a href='https://boards.greenhouse.io/spacex/jobs/8998001002?gh_jid=8998001002'>Apply</a></td>
-      <td>Dec 28, 2026</td>
+      <td>Cape Canaveral, FL</td>
+      <td>Internal Fleet Driver  </td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/9001671002?gh_jid=9001671002'>Apply</a></td>
+      <td>Dec 29, 2026</td>
     </tr>
     <tr>
-      <td><b>spacex</b></td>
-      <td>Hawthorne, CA</td>
-      <td>Structural Engineer (Critical Infrastructure)</td>
-      <td><a href='https://boards.greenhouse.io/spacex/jobs/8998100002?gh_jid=8998100002'>Apply</a></td>
-      <td>Dec 28, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Vast</b></td>
-      <td>Long Beach, California, United States</td>
-      <td>Space Food Systems Intern</td>
-      <td><a href='https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006'>Apply</a></td>
-      <td>Dec 28, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Verkada </b></td>
-      <td>San Mateo, CA United States</td>
-      <td>Backend Engineer - Intercom </td>
-      <td><a href='https://job-boards.greenhouse.io/verkada/jobs/5328023007'>Apply</a></td>
-      <td>Dec 28, 2026</td>
-    </tr>
-    <tr>
-      <td><b>Workday</b></td>
-      <td>USA, CO, Boulder</td>
-      <td>Software Development Engineer</td>
-      <td><a href='https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CO-Boulder/Software-Development-Engineer_JR-0111958'>Apply</a></td>
-      <td>Posted Today</td>
-    </tr>
-    <tr>
-      <td><b>Workday</b></td>
-      <td>USA, CA, Pleasanton</td>
-      <td>Software Development Engineer</td>
-      <td><a href='https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/P4-Sr-Software-Development-Engineer_JR-0110776'>Apply</a></td>
-      <td>Posted 2 Days Ago</td>
+      <td><b>Woven</b></td>
+      <td>Ann Arbor, MI</td>
+      <td>Software Engineer, Tooling (Internship)</td>
+      <td><a href='https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296'>Apply</a></td>
+      <td>2026-12-29 15:13:57</td>
     </tr>
   </tbody>
 <table>

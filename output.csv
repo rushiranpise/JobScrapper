@@ -1,13 +1,20 @@
-company,title,location,link,postedOn,updatedOn
-Anduril Industries,Failure Analysis & Supplier Quality Engineer (Electronics/PCBA),"Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5338907007?gh_jid=5338907007,2026-12-28T15:36:08-05:00,2026-12-28T15:36:08-05:00
-Anduril Industries,"Production Software Engineer, Radar Systems","Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007,2026-12-28T15:19:56-05:00,2026-12-28T15:19:56-05:00
-Anduril Industries,"Software Production Engineer, Radar Systems","Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5338887007?gh_jid=5338887007,2026-12-28T15:22:32-05:00,2026-12-28T15:22:32-05:00
-Empower,Summer 2027 Intern - Supervision,CT Hartford,https://empower.wd12.myworkdayjobs.com/en-US/empower/job/CT-Hartford/Summer-2027-Intern---Supervision_R0064408,Posted Today,
-NVIDIAExternalCareerSite,AI Research Scientist - New College Grad 2027,"US, CA, Santa Clara",https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405,Posted Today,
-NVIDIAExternalCareerSite,"Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027","US, CA, Santa Clara",https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420,Posted Today,
-spacex,Data Center Facilities Technician,"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8998001002?gh_jid=8998001002,2026-12-28T14:00:49-05:00,2026-12-28T14:00:49-05:00
-spacex,Structural Engineer (Critical Infrastructure),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8998100002?gh_jid=8998100002,2026-12-28T14:05:33-05:00,2026-12-28T14:05:33-05:00
-Vast,Space Food Systems Intern,"Long Beach, California, United States",https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006,2026-12-28T12:40:02-05:00,2026-12-28T19:16:43-05:00
-Verkada ,Backend Engineer - Intercom ,"San Mateo, CA United States",https://job-boards.greenhouse.io/verkada/jobs/5328023007,2026-12-28T13:16:48-05:00,2026-12-28T13:16:48-05:00
-Workday,Software Development Engineer,"USA, CO, Boulder",https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CO-Boulder/Software-Development-Engineer_JR-0111958,Posted Today,
-Workday,Software Development Engineer,"USA, CA, Pleasanton",https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/P4-Sr-Software-Development-Engineer_JR-0110776,Posted 2 Days Ago,
+company,title,location,postedOn,link,updatedOn
+ASMLEXT1,Upgrade Install and Relocation Engineer,"N Phoenix, AZ, USA",Posted Today,https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/N-Phoenix-AZ-USA/Upgrade-Install-and-Relocation-Engineer_J-00361187,
+ASMLEXT1,Upgrade Install and Relocation Engineer,"Austin, TX, USA",Posted Yesterday,https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/Austin-TX-USA/Upgrade-Install-and-Relocation-Engineer_J-00361185,
+Esri,Application Developer - JavaScript,"St. Louis, MO - Globe",2026-12-29T16:40:05-05:00,https://www.esri.com/careers/5317762007?gh_jid=5317762007,2026-12-29T16:46:42-05:00
+Esri,Application Developer - JavaScript,"Redlands, CA",2026-12-29T16:40:01-05:00,https://www.esri.com/careers/5317760007?gh_jid=5317760007,2026-12-29T16:45:54-05:00
+Esri,Application Developer - JavaScript,"Philadelphia, PA",2026-12-29T16:39:59-05:00,https://www.esri.com/careers/5317757007?gh_jid=5317757007,2026-12-29T16:44:44-05:00
+Esri,Application Developer - JavaScript,"Olympia, WA",2026-12-29T16:39:55-05:00,https://www.esri.com/careers/5317756007?gh_jid=5317756007,2026-12-29T16:44:34-05:00
+Esri,Application Developer - JavaScript,"Minneapolis, MN",2026-12-29T16:39:53-05:00,https://www.esri.com/careers/5317755007?gh_jid=5317755007,2026-12-29T16:42:24-05:00
+Esri,Application Developer - JavaScript,"Denver, CO - Louisville",2026-12-29T16:39:52-05:00,https://www.esri.com/careers/5317754007?gh_jid=5317754007,2026-12-29T16:42:13-05:00
+Esri,Application Developer - JavaScript,"Charlotte, NC - Ballantyne",2026-12-29T16:39:50-05:00,https://www.esri.com/careers/5317732007?gh_jid=5317732007,2026-12-29T16:41:59-05:00
+Esri,Application Developer - JavaScript,"Vienna, Virginia, United States",2026-12-29T16:40:07-05:00,https://www.esri.com/careers/5317763007?gh_jid=5317763007,2026-12-29T16:46:53-05:00
+Esri,Application Developer - JavaScript,"San Antonio, TX",2026-12-29T16:40:03-05:00,https://www.esri.com/careers/5317761007?gh_jid=5317761007,2026-12-29T16:46:26-05:00
+Esri,GIS Solution Engineer - Infrastructure,"San Antonio, TX",2026-12-29T14:09:08-05:00,https://www.esri.com/careers/5329574007?gh_jid=5329574007,2026-12-29T14:09:08-05:00
+Esri,GIS Solution Engineer - Infrastructure,"Charlotte, NC - Ballantyne",2026-12-29T14:09:12-05:00,https://www.esri.com/careers/5329576007?gh_jid=5329576007,2026-12-29T14:09:12-05:00
+Esri,GIS Solution Engineer - Infrastructure,"Denver, CO - Louisville",2026-12-29T14:09:10-05:00,https://www.esri.com/careers/5329575007?gh_jid=5329575007,2026-12-29T14:09:10-05:00
+Esri,GIS Solution Engineer - Infrastructure,"Redlands, CA",2026-12-29T14:09:07-05:00,https://www.esri.com/careers/5329556007?gh_jid=5329556007,2026-12-29T14:09:07-05:00
+flir,College Intern - Technical,"US - Woodridge, IL",Posted Today,https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433,
+Natera ,"Software Engineer III, Women's Health",US Remote,2026-11-04T13:05:15-05:00,https://job-boards.greenhouse.io/natera/jobs/6239914004,2026-12-29T16:55:11-05:00
+spacex,Internal Fleet Driver  ,"Cape Canaveral, FL",2026-12-29T13:24:11-05:00,https://boards.greenhouse.io/spacex/jobs/9001671002?gh_jid=9001671002,2026-12-29T13:24:11-05:00
+Woven,"Software Engineer, Tooling (Internship)","Ann Arbor, MI",2026-12-29 15:13:57,https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296,N/A
