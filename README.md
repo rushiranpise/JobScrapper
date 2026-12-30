@@ -4,7 +4,146 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-29 21:32:41](#batch-2026-12-29-21-32-41)
 - [Batch at 2026-12-29 16:05:17](#batch-2026-12-29-16-05-17)
+
+<h3 id='batch-2026-12-29-21-32-41'>🕐 Batch at 2026-12-29 21:32:41</h3>
+
+📊 **Total jobs in this batch: 16**
+
+**Per company:**
+- Anduril Industries: 5 jobs
+- Motorola Solutions, Inc: 3 jobs
+- Lyft: 4 jobs
+- spacex: 4 jobs
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Fort Collins, Colorado, United States</td>
+      <td>DevOps Engineer</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Fort Collins, Colorado, United States</td>
+      <td>DevOps Engineer, Radar</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Broomfield, Colorado, United States; Fort Collins, Colorado, United States</td>
+      <td>Electrical Sustainment Engineer</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5317805007?gh_jid=5317805007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Broomfield, Colorado, United States; Fort Collins, Colorado, United States</td>
+      <td>Field Software Engineer</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5340368007?gh_jid=5340368007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Anduril Industries</b></td>
+      <td>Fort Collins, Colorado, United States</td>
+      <td>Software Quality Engineer, Radar</td>
+      <td><a href='https://boards.greenhouse.io/andurilindustries/jobs/5340396007?gh_jid=5340396007'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Motorola Solutions, Inc</b></td>
+      <td>Illinois Remote Work, More...</td>
+      <td>DevOps Engineer (US Remote)</td>
+      <td><a href='https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Illinois-Remote-Work/DevOps-Engineer--US-Remote-_R71962'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Motorola Solutions, Inc</b></td>
+      <td>Chicago, IL, More...</td>
+      <td>Public Safety Product Operations Intern - Summer 2027 Internship</td>
+      <td><a href='https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Motorola Solutions, Inc</b></td>
+      <td>Chicago, IL, More...</td>
+      <td>Enterprise Solution Specialist Co-Op</td>
+      <td><a href='https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Enterprise-Solution-Specialist-Co-Op_R71525'>Apply</a></td>
+      <td>Posted Today</td>
+    </tr>
+    <tr>
+      <td><b>Lyft</b></td>
+      <td>Seattle, WA</td>
+      <td>Data Scientist</td>
+      <td><a href='https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Lyft</b></td>
+      <td>San Francisco, CA</td>
+      <td>Software Engineer</td>
+      <td><a href='https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Lyft</b></td>
+      <td>San Francisco, CA</td>
+      <td>Software Engineer</td>
+      <td><a href='https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>Lyft</b></td>
+      <td>New York, NY</td>
+      <td>Software Engineer</td>
+      <td><a href='https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Bastrop, TX</td>
+      <td>CNC Programmer (Starlink)</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/8997909002?gh_jid=8997909002'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Bastrop, TX</td>
+      <td>Data Center Technician</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/9003056002?gh_jid=9003056002'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Memphis, TN</td>
+      <td>Environmental Engineer (AI Supercomputer)</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/9002377002?gh_jid=9002377002'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Vandenberg, CA</td>
+      <td>IT Network Infrastructure Technician   </td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/9003060002?gh_jid=9003060002'>Apply</a></td>
+      <td>Dec 29, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-29-16-05-17'>🕐 Batch at 2026-12-29 16:05:17</h3>
 
@@ -166,4 +305,3 @@
 <table>
 
 ---
-

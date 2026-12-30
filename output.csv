@@ -1,20 +1,17 @@
-company,title,location,postedOn,link,updatedOn
-ASMLEXT1,Upgrade Install and Relocation Engineer,"N Phoenix, AZ, USA",Posted Today,https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/N-Phoenix-AZ-USA/Upgrade-Install-and-Relocation-Engineer_J-00361187,
-ASMLEXT1,Upgrade Install and Relocation Engineer,"Austin, TX, USA",Posted Yesterday,https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/job/Austin-TX-USA/Upgrade-Install-and-Relocation-Engineer_J-00361185,
-Esri,Application Developer - JavaScript,"St. Louis, MO - Globe",2026-12-29T16:40:05-05:00,https://www.esri.com/careers/5317762007?gh_jid=5317762007,2026-12-29T16:46:42-05:00
-Esri,Application Developer - JavaScript,"Redlands, CA",2026-12-29T16:40:01-05:00,https://www.esri.com/careers/5317760007?gh_jid=5317760007,2026-12-29T16:45:54-05:00
-Esri,Application Developer - JavaScript,"Philadelphia, PA",2026-12-29T16:39:59-05:00,https://www.esri.com/careers/5317757007?gh_jid=5317757007,2026-12-29T16:44:44-05:00
-Esri,Application Developer - JavaScript,"Olympia, WA",2026-12-29T16:39:55-05:00,https://www.esri.com/careers/5317756007?gh_jid=5317756007,2026-12-29T16:44:34-05:00
-Esri,Application Developer - JavaScript,"Minneapolis, MN",2026-12-29T16:39:53-05:00,https://www.esri.com/careers/5317755007?gh_jid=5317755007,2026-12-29T16:42:24-05:00
-Esri,Application Developer - JavaScript,"Denver, CO - Louisville",2026-12-29T16:39:52-05:00,https://www.esri.com/careers/5317754007?gh_jid=5317754007,2026-12-29T16:42:13-05:00
-Esri,Application Developer - JavaScript,"Charlotte, NC - Ballantyne",2026-12-29T16:39:50-05:00,https://www.esri.com/careers/5317732007?gh_jid=5317732007,2026-12-29T16:41:59-05:00
-Esri,Application Developer - JavaScript,"Vienna, Virginia, United States",2026-12-29T16:40:07-05:00,https://www.esri.com/careers/5317763007?gh_jid=5317763007,2026-12-29T16:46:53-05:00
-Esri,Application Developer - JavaScript,"San Antonio, TX",2026-12-29T16:40:03-05:00,https://www.esri.com/careers/5317761007?gh_jid=5317761007,2026-12-29T16:46:26-05:00
-Esri,GIS Solution Engineer - Infrastructure,"San Antonio, TX",2026-12-29T14:09:08-05:00,https://www.esri.com/careers/5329574007?gh_jid=5329574007,2026-12-29T14:09:08-05:00
-Esri,GIS Solution Engineer - Infrastructure,"Charlotte, NC - Ballantyne",2026-12-29T14:09:12-05:00,https://www.esri.com/careers/5329576007?gh_jid=5329576007,2026-12-29T14:09:12-05:00
-Esri,GIS Solution Engineer - Infrastructure,"Denver, CO - Louisville",2026-12-29T14:09:10-05:00,https://www.esri.com/careers/5329575007?gh_jid=5329575007,2026-12-29T14:09:10-05:00
-Esri,GIS Solution Engineer - Infrastructure,"Redlands, CA",2026-12-29T14:09:07-05:00,https://www.esri.com/careers/5329556007?gh_jid=5329556007,2026-12-29T14:09:07-05:00
-flir,College Intern - Technical,"US - Woodridge, IL",Posted Today,https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433,
-Natera ,"Software Engineer III, Women's Health",US Remote,2026-11-04T13:05:15-05:00,https://job-boards.greenhouse.io/natera/jobs/6239914004,2026-12-29T16:55:11-05:00
-spacex,Internal Fleet Driver  ,"Cape Canaveral, FL",2026-12-29T13:24:11-05:00,https://boards.greenhouse.io/spacex/jobs/9001671002?gh_jid=9001671002,2026-12-29T13:24:11-05:00
-Woven,"Software Engineer, Tooling (Internship)","Ann Arbor, MI",2026-12-29 15:13:57,https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296,N/A
+company,title,location,link,postedOn,updatedOn
+Anduril Industries,DevOps Engineer,"Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007,2026-12-29T19:35:28-05:00,2026-12-29T19:35:28-05:00
+Anduril Industries,"DevOps Engineer, Radar","Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007,2026-12-29T19:34:50-05:00,2026-12-29T19:34:50-05:00
+Anduril Industries,Electrical Sustainment Engineer,"Broomfield, Colorado, United States; Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5317805007?gh_jid=5317805007,2026-12-29T19:11:12-05:00,2026-12-29T19:11:12-05:00
+Anduril Industries,Field Software Engineer,"Broomfield, Colorado, United States; Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5340368007?gh_jid=5340368007,2026-12-29T19:14:30-05:00,2026-12-29T19:14:30-05:00
+Anduril Industries,"Software Quality Engineer, Radar","Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5340396007?gh_jid=5340396007,2026-12-29T19:34:13-05:00,2026-12-29T19:34:13-05:00
+"Motorola Solutions, Inc",DevOps Engineer (US Remote),"Illinois Remote Work, More...",https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Illinois-Remote-Work/DevOps-Engineer--US-Remote-_R71962,Posted Today,
+"Motorola Solutions, Inc",Public Safety Product Operations Intern - Summer 2027 Internship,"Chicago, IL, More...",https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225,Posted Today,
+"Motorola Solutions, Inc",Enterprise Solution Specialist Co-Op,"Chicago, IL, More...",https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Enterprise-Solution-Specialist-Co-Op_R71525,Posted Today,
+Lyft,Data Scientist,"Seattle, WA",https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002,2026-12-29T19:25:40-05:00,2026-12-29T19:50:54-05:00
+Lyft,Software Engineer,"San Francisco, CA",https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002,2026-12-29T19:16:23-05:00,2026-12-29T19:16:23-05:00
+Lyft,Software Engineer,"San Francisco, CA",https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002,2026-12-29T19:36:09-05:00,2026-12-29T19:36:09-05:00
+Lyft,Software Engineer,"New York, NY",https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002,2026-12-29T19:48:07-05:00,2026-12-29T19:48:07-05:00
+spacex,CNC Programmer (Starlink),"Bastrop, TX",https://boards.greenhouse.io/spacex/jobs/8997909002?gh_jid=8997909002,2026-12-29T18:54:54-05:00,2026-12-29T18:54:54-05:00
+spacex,Data Center Technician,"Bastrop, TX",https://boards.greenhouse.io/spacex/jobs/9003056002?gh_jid=9003056002,2026-12-29T18:49:38-05:00,2026-12-29T18:49:38-05:00
+spacex,Environmental Engineer (AI Supercomputer),"Memphis, TN",https://boards.greenhouse.io/spacex/jobs/9002377002?gh_jid=9002377002,2026-12-29T18:35:14-05:00,2026-12-29T18:35:14-05:00
+spacex,IT Network Infrastructure Technician   ,"Vandenberg, CA",https://boards.greenhouse.io/spacex/jobs/9003060002?gh_jid=9003060002,2026-12-29T19:38:53-05:00,2026-12-29T19:38:53-05:00
