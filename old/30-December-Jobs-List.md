@@ -4,8 +4,39 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-30 21:42:28](#batch-2026-12-30-21-42-28)
 - [Batch at 2026-12-30 16:16:27](#batch-2026-12-30-16-16-27)
 - [Batch at 2026-12-30 06:36:19](#batch-2026-12-30-06-36-19)
+
+<h3 id='batch-2026-12-30-21-42-28'>🕐 Batch at 2026-12-30 21:42:28</h3>
+
+📊 **Total jobs in this batch: 1**
+
+**Per company:**
+- spacex: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Redmond, WA</td>
+      <td>Software Engineer, Hardware Test & Automation (Starlink)</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002'>Apply</a></td>
+      <td>Dec 30, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-30-16-16-27'>🕐 Batch at 2026-12-30 16:16:27</h3>
 
@@ -82,7 +113,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-30-06-36-19'>🕐 Batch at 2026-12-30 06:36:19</h3>
 
 📊 **Total jobs in this batch: 3**
