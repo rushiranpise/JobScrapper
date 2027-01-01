@@ -4,8 +4,39 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2026-12-31 21:58:25](#batch-2026-12-31-21-58-25)
 - [Batch at 2026-12-31 16:07:24](#batch-2026-12-31-16-07-24)
 - [Batch at 2026-12-31 06:51:08](#batch-2026-12-31-06-51-08)
+
+<h3 id='batch-2026-12-31-21-58-25'>🕐 Batch at 2026-12-31 21:58:25</h3>
+
+📊 **Total jobs in this batch: 1**
+
+**Per company:**
+- spacex: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>spacex</b></td>
+      <td>Redmond, WA</td>
+      <td>Data Engineer, Ground Network Engineering (Gateway)</td>
+      <td><a href='https://boards.greenhouse.io/spacex/jobs/9004109002?gh_jid=9004109002'>Apply</a></td>
+      <td>Dec 31, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2026-12-31-16-07-24'>🕐 Batch at 2026-12-31 16:07:24</h3>
 
@@ -105,7 +136,6 @@
 <table>
 
 ---
-
 <h3 id='batch-2026-12-31-06-51-08'>🕐 Batch at 2026-12-31 06:51:08</h3>
 
 📊 **Total jobs in this batch: 4**
