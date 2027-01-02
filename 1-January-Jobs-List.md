@@ -4,7 +4,38 @@
 
 ## 📑 Batch Index
 
+- [Batch at 2027-01-01 21:26:57](#batch-2027-01-01-21-26-57)
 - [Batch at 2027-01-01 16:11:40](#batch-2027-01-01-16-11-40)
+
+<h3 id='batch-2027-01-01-21-26-57'>🕐 Batch at 2027-01-01 21:26:57</h3>
+
+📊 **Total jobs in this batch: 1**
+
+**Per company:**
+- Fivetran: 1 job
+
+<table>
+  <thead>
+    <tr>
+      <th>🏢 Company</th>
+      <th>📍 Location</th>
+      <th>💼 Role</th>
+      <th>🔗 Link</th>
+      <th>📅 Posted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Fivetran</b></td>
+      <td>Oakland, California, United States</td>
+      <td>People Systems Engineer, AI Transformation</td>
+      <td><a href='https://www.fivetran.com/careers/job?gh_jid=8204090003'>Apply</a></td>
+      <td>Nov 18, 2026</td>
+    </tr>
+  </tbody>
+<table>
+
+---
 
 <h3 id='batch-2027-01-01-16-11-40'>🕐 Batch at 2027-01-01 16:11:40</h3>
 
@@ -43,4 +74,3 @@
 <table>
 
 ---
-
